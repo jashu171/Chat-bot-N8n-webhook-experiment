@@ -1,59 +1,758 @@
-2025-08-08 23:06:23,862 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
-2025-08-08 23:06:23,863 - __main__ - INFO - Vector store initialized successfully
-2025-08-08 23:06:23,869 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 0
-2025-08-08 23:06:23,869 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
-2025-08-08 23:06:23,944 - __main__ - INFO - Document parser initialized
-2025-08-08 23:06:23,962 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+2025-08-09 00:06:29,686 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-08-09 00:06:29,686 - __main__ - INFO - Vector store initialized successfully
+2025-08-09 00:06:29,692 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 1
+2025-08-09 00:06:29,692 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-08-09 00:06:29,749 - __main__ - INFO - Document parser initialized
+2025-08-09 00:06:29,756 - werkzeug - WARNING -  * Debugger is active!
+2025-08-09 00:06:29,761 - werkzeug - INFO -  * Debugger PIN: 289-453-737
+2025-08-09 00:06:44,122 - werkzeug - INFO -  * Detected change in '/Users/jashu/Desktop/Embsys project/test_n8n_webhook.py', reloading
+2025-08-09 00:06:45,441 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-08-09 00:06:45,441 - __main__ - INFO - Vector store initialized successfully
+2025-08-09 00:06:45,447 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 1
+2025-08-09 00:06:45,447 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-08-09 00:06:45,498 - __main__ - INFO - Document parser initialized
+2025-08-09 00:06:45,505 - werkzeug - WARNING -  * Debugger is active!
+2025-08-09 00:06:45,511 - werkzeug - INFO -  * Debugger PIN: 289-453-737
+2025-08-09 00:09:38,300 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-08-09 00:09:38,301 - __main__ - INFO - Vector store initialized successfully
+2025-08-09 00:09:38,307 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 1
+2025-08-09 00:09:38,307 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-08-09 00:09:38,381 - __main__ - INFO - Document parser initialized
+2025-08-09 00:09:38,393 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
  * Running on all addresses (0.0.0.0)
  * Running on http://127.0.0.1:4000
  * Running on http://192.168.232.66:4000
-2025-08-08 23:06:23,962 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
-2025-08-08 23:06:23,963 - werkzeug - INFO -  * Restarting with stat
-2025-08-08 23:06:24,698 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
-2025-08-08 23:06:24,699 - __main__ - INFO - Vector store initialized successfully
-2025-08-08 23:06:24,704 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 0
-2025-08-08 23:06:24,704 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
-2025-08-08 23:06:24,741 - __main__ - INFO - Document parser initialized
-2025-08-08 23:06:24,746 - werkzeug - WARNING -  * Debugger is active!
-2025-08-08 23:06:24,755 - werkzeug - INFO -  * Debugger PIN: 289-453-737
-2025-08-08 23:06:29,985 - werkzeug - INFO - 127.0.0.1 - - [08/Aug/2025 23:06:29] "GET / HTTP/1.1" 200 -
-2025-08-08 23:06:30,003 - werkzeug - INFO - 127.0.0.1 - - [08/Aug/2025 23:06:30] "[36mGET /static/css/company.css HTTP/1.1[0m" 304 -
-2025-08-08 23:06:30,004 - werkzeug - INFO - 127.0.0.1 - - [08/Aug/2025 23:06:30] "[36mGET /static/js/company.js HTTP/1.1[0m" 304 -
-2025-08-08 23:06:30,011 - werkzeug - INFO - 127.0.0.1 - - [08/Aug/2025 23:06:30] "[36mGET /static/images/background.png HTTP/1.1[0m" 304 -
-2025-08-08 23:06:30,162 - werkzeug - INFO - 127.0.0.1 - - [08/Aug/2025 23:06:30] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
-2025-08-08 23:06:31,796 - werkzeug - INFO - 127.0.0.1 - - [08/Aug/2025 23:06:31] "[32mGET /start-free HTTP/1.1[0m" 302 -
-2025-08-08 23:06:31,808 - werkzeug - INFO - 127.0.0.1 - - [08/Aug/2025 23:06:31] "GET /chat HTTP/1.1" 200 -
-2025-08-08 23:06:31,821 - werkzeug - INFO - 127.0.0.1 - - [08/Aug/2025 23:06:31] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
-2025-08-08 23:06:31,823 - werkzeug - INFO - 127.0.0.1 - - [08/Aug/2025 23:06:31] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
-2025-08-08 23:06:31,839 - werkzeug - INFO - 127.0.0.1 - - [08/Aug/2025 23:06:31] "GET /api/health HTTP/1.1" 200 -
-2025-08-08 23:06:31,848 - werkzeug - INFO - 127.0.0.1 - - [08/Aug/2025 23:06:31] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
-2025-08-08 23:06:31,851 - werkzeug - INFO - 127.0.0.1 - - [08/Aug/2025 23:06:31] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
-2025-08-08 23:06:54,385 - __main__ - INFO - Searching vector store for query: 'tell me about N8N tool?...'
-2025-08-08 23:06:54,387 - __main__ - INFO - Collection has 0 documents
-2025-08-08 23:06:54,387 - __main__ - WARNING - No documents in collection - upload some documents first
-2025-08-08 23:06:54,388 - __main__ - INFO - Generating response for query: 'tell me about N8N tool?...'
-2025-08-08 23:06:54,388 - __main__ - INFO - Context chunks available: 0
-2025-08-08 23:06:54,388 - __main__ - INFO - LLM model available: True
-2025-08-08 23:06:54,388 - __main__ - INFO - Sending request to LLM without context
-2025-08-08 23:07:00,852 - __main__ - INFO - LLM response generated successfully
-2025-08-08 23:07:00,853 - werkzeug - INFO - 127.0.0.1 - - [08/Aug/2025 23:07:00] "POST /api/query HTTP/1.1" 200 -
-2025-08-08 23:07:52,293 - __main__ - INFO - File saved: uploads/Store_Inventory_Analysis_Corrected.csv
-2025-08-08 23:07:53,240 - chatbot_modules.utils.simple_vector_store - INFO - Added 1 documents to vector store
-2025-08-08 23:07:53,240 - __main__ - INFO - Successfully processed Store_Inventory_Analysis_Corrected.csv: 1 chunks
-2025-08-08 23:07:53,241 - werkzeug - INFO - 127.0.0.1 - - [08/Aug/2025 23:07:53] "POST /api/upload HTTP/1.1" 200 -
-2025-08-08 23:08:09,080 - __main__ - INFO - Searching vector store for query: 'total sales ?...'
-2025-08-08 23:08:09,083 - __main__ - INFO - Collection has 1 documents
-2025-08-08 23:08:09,185 - chromadb.segment.impl.vector.local_persistent_hnsw - WARNING - Number of requested results 5 is greater than number of elements in index 1, updating n_results = 1
-2025-08-08 23:08:09,187 - chatbot_modules.utils.simple_vector_store - INFO - Raw similarity scores before filtering: [0]
-2025-08-08 23:08:09,187 - chatbot_modules.utils.simple_vector_store - INFO - Similarity threshold: 0.0
-2025-08-08 23:08:09,187 - chatbot_modules.utils.simple_vector_store - INFO - Search returned 1 results for query: total sales ?...
-2025-08-08 23:08:09,187 - __main__ - INFO - Found 1 relevant chunks with scores: [0]
-2025-08-08 23:08:09,187 - __main__ - INFO - All similarity scores: [0]
-2025-08-08 23:08:09,187 - __main__ - INFO - Max similarity score: 0
-2025-08-08 23:08:09,187 - __main__ - INFO - Min similarity score: 0
-2025-08-08 23:08:09,187 - __main__ - INFO - Generating response for query: 'total sales ?...'
-2025-08-08 23:08:09,187 - __main__ - INFO - Context chunks available: 1
-2025-08-08 23:08:09,188 - __main__ - INFO - LLM model available: True
-2025-08-08 23:08:09,188 - __main__ - INFO - Sending request to LLM with context
-2025-08-08 23:08:10,415 - __main__ - INFO - LLM response generated successfully
-2025-08-08 23:08:10,417 - werkzeug - INFO - 127.0.0.1 - - [08/Aug/2025 23:08:10] "POST /api/query HTTP/1.1" 200 -
+2025-08-09 00:09:38,393 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-09 00:09:38,394 - werkzeug - INFO -  * Restarting with stat
+2025-08-09 00:09:39,144 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-08-09 00:09:39,144 - __main__ - INFO - Vector store initialized successfully
+2025-08-09 00:09:39,150 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 1
+2025-08-09 00:09:39,150 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-08-09 00:09:39,187 - __main__ - INFO - Document parser initialized
+2025-08-09 00:09:39,193 - werkzeug - WARNING -  * Debugger is active!
+2025-08-09 00:09:39,201 - werkzeug - INFO -  * Debugger PIN: 289-453-737
+2025-08-09 00:09:48,616 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:09:48] "GET /chat HTTP/1.1" 200 -
+2025-08-09 00:09:48,636 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:09:48] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-08-09 00:09:48,695 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:09:48] "GET /static/js/chatbot.js HTTP/1.1" 200 -
+2025-08-09 00:09:48,986 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:09:48] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 00:09:48,992 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:09:48] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 00:10:31,404 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:10:31] "GET /chat HTTP/1.1" 200 -
+2025-08-09 00:10:31,428 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:10:31] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-08-09 00:10:31,431 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:10:31] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-08-09 00:10:31,461 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:10:31] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 00:10:31,462 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:10:31] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 00:10:41,228 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:10:41] "GET /api/health HTTP/1.1" 200 -
+2025-08-09 00:11:43,410 - __main__ - INFO - Making webhook call to: http://localhost:5678/webhook-test/chicago with method: GET
+2025-08-09 00:11:43,419 - __main__ - WARNING - Webhook call failed: http://localhost:5678/webhook-test/chicago - Error: Failed to connect to webhook endpoint
+2025-08-09 00:11:43,419 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:11:43] "[35m[1mPOST /api/webhook HTTP/1.1[0m" 502 -
+2025-08-09 00:11:43,422 - __main__ - INFO - Making webhook call to: http://localhost:5678/webhook-test/chicago with method: POST
+2025-08-09 00:11:43,423 - __main__ - WARNING - Webhook call failed: http://localhost:5678/webhook-test/chicago - Error: Failed to connect to webhook endpoint
+2025-08-09 00:11:43,423 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:11:43] "[35m[1mPOST /api/webhook HTTP/1.1[0m" 502 -
+2025-08-09 00:11:43,424 - __main__ - INFO - Making webhook call to: invalid-url with method: GET
+2025-08-09 00:11:43,424 - __main__ - WARNING - Webhook call failed: invalid-url - Error: Invalid webhook URL provided
+2025-08-09 00:11:43,425 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:11:43] "[31m[1mPOST /api/webhook HTTP/1.1[0m" 400 -
+2025-08-09 00:11:43,426 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:11:43] "[31m[1mPOST /api/webhook HTTP/1.1[0m" 400 -
+2025-08-09 00:25:34,503 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-08-09 00:25:34,504 - __main__ - INFO - Vector store initialized successfully
+2025-08-09 00:25:34,510 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 1
+2025-08-09 00:25:34,510 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-08-09 00:25:34,583 - __main__ - INFO - Document parser initialized
+2025-08-09 00:25:34,596 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:4000
+ * Running on http://192.168.232.66:4000
+2025-08-09 00:25:34,596 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-09 00:25:34,596 - werkzeug - INFO -  * Restarting with stat
+2025-08-09 00:25:35,319 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-08-09 00:25:35,319 - __main__ - INFO - Vector store initialized successfully
+2025-08-09 00:25:35,325 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 1
+2025-08-09 00:25:35,325 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-08-09 00:25:35,359 - __main__ - INFO - Document parser initialized
+2025-08-09 00:25:35,365 - werkzeug - WARNING -  * Debugger is active!
+2025-08-09 00:25:35,372 - werkzeug - INFO -  * Debugger PIN: 289-453-737
+2025-08-09 00:25:41,356 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:25:41] "GET /chat HTTP/1.1" 200 -
+2025-08-09 00:25:41,369 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:25:41] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-08-09 00:25:41,371 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:25:41] "GET /static/js/chatbot.js HTTP/1.1" 200 -
+2025-08-09 00:25:41,382 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:25:41] "GET /api/health HTTP/1.1" 200 -
+2025-08-09 00:25:41,496 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:25:41] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 00:25:41,499 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:25:41] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 00:25:51,817 - __main__ - INFO - Making webhook call to: http://localhost:5678/webhook-test/chicago with method: GET
+2025-08-09 00:25:51,831 - __main__ - WARNING - Webhook call failed: http://localhost:5678/webhook-test/chicago - Error: Failed to connect to webhook endpoint
+2025-08-09 00:25:51,832 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:25:51] "[35m[1mPOST /api/webhook HTTP/1.1[0m" 502 -
+2025-08-09 00:26:11,376 - chatbot_modules.utils.simple_vector_store - INFO - Cleared collection: document_store
+2025-08-09 00:26:11,378 - __main__ - INFO - Document store and uploads cleared
+2025-08-09 00:26:11,378 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:26:11] "POST /api/clear HTTP/1.1" 200 -
+2025-08-09 00:26:13,503 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:26:13] "GET /chat HTTP/1.1" 200 -
+2025-08-09 00:26:13,521 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:26:13] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-08-09 00:26:13,522 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:26:13] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-08-09 00:26:13,532 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:26:13] "GET /api/health HTTP/1.1" 200 -
+2025-08-09 00:26:13,538 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:26:13] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 00:26:13,540 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:26:13] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 00:26:22,215 - __main__ - INFO - Making webhook call to: http://localhost:5678/webhook-test/chicago with method: GET
+2025-08-09 00:26:22,219 - __main__ - WARNING - Webhook call failed: http://localhost:5678/webhook-test/chicago - Error: Failed to connect to webhook endpoint
+2025-08-09 00:26:22,220 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:26:22] "[35m[1mPOST /api/webhook HTTP/1.1[0m" 502 -
+2025-08-09 00:28:27,039 - __main__ - INFO - Making webhook call to: http://localhost:5678/webhook-test/chicago with method: GET
+2025-08-09 00:28:27,048 - __main__ - WARNING - Webhook call failed: http://localhost:5678/webhook-test/chicago - Error: Failed to connect to webhook endpoint
+2025-08-09 00:28:27,051 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 00:28:27] "[35m[1mPOST /api/webhook HTTP/1.1[0m" 502 -
+2025-08-09 11:58:02,786 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-08-09 11:58:02,787 - __main__ - INFO - Vector store initialized successfully
+2025-08-09 11:58:02,794 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 0
+2025-08-09 11:58:02,794 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-08-09 11:58:02,887 - __main__ - INFO - Document parser initialized
+2025-08-09 11:58:02,906 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:4000
+ * Running on http://192.168.232.66:4000
+2025-08-09 11:58:02,906 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-09 11:58:02,907 - werkzeug - INFO -  * Restarting with stat
+2025-08-09 11:58:03,695 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-08-09 11:58:03,696 - __main__ - INFO - Vector store initialized successfully
+2025-08-09 11:58:03,702 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 0
+2025-08-09 11:58:03,702 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-08-09 11:58:03,740 - __main__ - INFO - Document parser initialized
+2025-08-09 11:58:03,745 - werkzeug - WARNING -  * Debugger is active!
+2025-08-09 11:58:03,755 - werkzeug - INFO -  * Debugger PIN: 289-453-737
+2025-08-09 11:58:21,408 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 11:58:21] "GET / HTTP/1.1" 200 -
+2025-08-09 11:58:21,423 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 11:58:21] "[36mGET /static/css/company.css HTTP/1.1[0m" 304 -
+2025-08-09 11:58:21,423 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 11:58:21] "[36mGET /static/js/company.js HTTP/1.1[0m" 304 -
+2025-08-09 11:58:21,427 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 11:58:21] "[36mGET /static/images/background.png HTTP/1.1[0m" 304 -
+2025-08-09 11:58:21,570 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 11:58:21] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-09 12:00:30,804 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:30] "GET /chat HTTP/1.1" 200 -
+2025-08-09 12:00:30,814 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:30] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-08-09 12:00:30,815 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:30] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-08-09 12:00:30,826 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:30] "GET /api/health HTTP/1.1" 200 -
+2025-08-09 12:00:30,939 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:30] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 12:00:30,941 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:30] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 12:00:32,486 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:32] "GET / HTTP/1.1" 200 -
+2025-08-09 12:00:32,498 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:32] "[36mGET /static/css/company.css HTTP/1.1[0m" 304 -
+2025-08-09 12:00:32,498 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:32] "[36mGET /static/js/company.js HTTP/1.1[0m" 304 -
+2025-08-09 12:00:32,503 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:32] "[36mGET /static/images/background.png HTTP/1.1[0m" 304 -
+2025-08-09 12:00:32,554 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:32] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-09 12:00:35,905 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:35] "[32mGET /start-free HTTP/1.1[0m" 302 -
+2025-08-09 12:00:35,907 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:35] "GET /chat HTTP/1.1" 200 -
+2025-08-09 12:00:35,921 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:35] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-08-09 12:00:35,922 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:35] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-08-09 12:00:35,925 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:35] "GET /api/health HTTP/1.1" 200 -
+2025-08-09 12:00:35,940 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:35] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 12:00:35,942 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:35] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 12:00:50,671 - __main__ - INFO - Making webhook call to: http://localhost:5678/webhook-test/chicago with method: GET
+2025-08-09 12:00:50,689 - __main__ - WARNING - Webhook call failed: http://localhost:5678/webhook-test/chicago - Error: Failed to connect to webhook endpoint
+2025-08-09 12:00:50,690 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:00:50] "[35m[1mPOST /api/webhook HTTP/1.1[0m" 502 -
+2025-08-09 12:01:16,090 - __main__ - INFO - Searching vector store for query: 'webhook...'
+2025-08-09 12:01:16,093 - __main__ - INFO - Collection has 0 documents
+2025-08-09 12:01:16,094 - __main__ - WARNING - No documents in collection - upload some documents first
+2025-08-09 12:01:16,094 - __main__ - INFO - Generating response for query: 'webhook...'
+2025-08-09 12:01:16,094 - __main__ - INFO - Context chunks available: 0
+2025-08-09 12:01:16,094 - __main__ - INFO - LLM model available: True
+2025-08-09 12:01:16,094 - __main__ - INFO - Sending request to LLM without context
+2025-08-09 12:01:21,600 - __main__ - INFO - Making webhook call to: http://localhost:5678/webhook-test/chicago with method: GET
+2025-08-09 12:01:21,604 - __main__ - WARNING - Webhook call failed: http://localhost:5678/webhook-test/chicago - Error: Failed to connect to webhook endpoint
+2025-08-09 12:01:21,605 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:01:21] "[35m[1mPOST /api/webhook HTTP/1.1[0m" 502 -
+2025-08-09 12:01:23,781 - __main__ - INFO - LLM response generated successfully
+2025-08-09 12:01:23,782 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:01:23] "POST /api/query HTTP/1.1" 200 -
+2025-08-09 12:02:48,044 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:02:48] "[32mGET /start-free HTTP/1.1[0m" 302 -
+2025-08-09 12:02:48,049 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:02:48] "GET /chat HTTP/1.1" 200 -
+2025-08-09 12:02:48,063 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:02:48] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-08-09 12:02:48,063 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:02:48] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-08-09 12:02:48,082 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:02:48] "GET /api/health HTTP/1.1" 200 -
+2025-08-09 12:02:48,102 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:02:48] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 12:02:48,104 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:02:48] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 12:02:55,604 - __main__ - INFO - Making webhook call to: http://localhost:5678/webhook-test/chicago with method: GET
+2025-08-09 12:02:55,607 - __main__ - WARNING - Webhook call failed: http://localhost:5678/webhook-test/chicago - Error: Failed to connect to webhook endpoint
+2025-08-09 12:02:55,608 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:02:55] "[35m[1mPOST /api/webhook HTTP/1.1[0m" 502 -
+2025-08-09 12:08:03,620 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:08:03] "GET /chat HTTP/1.1" 200 -
+2025-08-09 12:08:03,635 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:08:03] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-08-09 12:08:03,637 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:08:03] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-08-09 12:08:03,649 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:08:03] "GET /api/health HTTP/1.1" 200 -
+2025-08-09 12:08:03,711 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:08:03] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 12:08:03,714 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:08:03] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 12:08:22,038 - __main__ - INFO - Making webhook call to: http://localhost:5678/webhook-test/chicago with method: GET
+2025-08-09 12:08:22,044 - __main__ - WARNING - Webhook call failed: http://localhost:5678/webhook-test/chicago - Error: Failed to connect to webhook endpoint
+2025-08-09 12:08:22,044 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:08:22] "[35m[1mPOST /api/webhook HTTP/1.1[0m" 502 -
+2025-08-09 12:10:14,914 - werkzeug - INFO -  * Detected change in '/Users/jashu/Desktop/Embsys project/mock_webhook_server.py', reloading
+2025-08-09 12:10:17,560 - werkzeug - INFO -  * Restarting with stat
+2025-08-09 12:10:18,671 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-08-09 12:10:18,671 - __main__ - INFO - Vector store initialized successfully
+2025-08-09 12:10:18,677 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 0
+2025-08-09 12:10:18,677 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-08-09 12:10:18,741 - __main__ - INFO - Document parser initialized
+2025-08-09 12:10:18,748 - werkzeug - WARNING -  * Debugger is active!
+2025-08-09 12:10:18,754 - werkzeug - INFO -  * Debugger PIN: 289-453-737
+2025-08-09 12:11:08,040 - werkzeug - INFO -  * Detected change in '/Users/jashu/Desktop/Embsys project/config.py', reloading
+2025-08-09 12:11:08,638 - werkzeug - INFO -  * Restarting with stat
+2025-08-09 12:11:09,616 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-08-09 12:11:09,616 - __main__ - INFO - Vector store initialized successfully
+2025-08-09 12:11:09,623 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 0
+2025-08-09 12:11:09,623 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-08-09 12:11:09,676 - __main__ - INFO - Document parser initialized
+2025-08-09 12:11:09,682 - werkzeug - WARNING -  * Debugger is active!
+2025-08-09 12:11:09,689 - werkzeug - INFO -  * Debugger PIN: 289-453-737
+2025-08-09 12:11:44,700 - werkzeug - INFO -  * Detected change in '/Users/jashu/Desktop/Embsys project/setup_n8n_connection.py', reloading
+2025-08-09 12:11:45,029 - werkzeug - INFO -  * Restarting with stat
+2025-08-09 12:11:46,050 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-08-09 12:11:46,050 - __main__ - INFO - Vector store initialized successfully
+2025-08-09 12:11:46,057 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 0
+2025-08-09 12:11:46,057 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-08-09 12:11:46,109 - __main__ - INFO - Document parser initialized
+2025-08-09 12:11:46,115 - werkzeug - WARNING -  * Debugger is active!
+2025-08-09 12:11:46,122 - werkzeug - INFO -  * Debugger PIN: 289-453-737
+2025-08-09 12:12:03,572 - werkzeug - INFO -  * Detected change in '/Users/jashu/Desktop/Embsys project/test_remote_webhook.py', reloading
+2025-08-09 12:12:03,843 - werkzeug - INFO -  * Restarting with stat
+2025-08-09 12:12:04,929 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-08-09 12:12:04,930 - __main__ - INFO - Vector store initialized successfully
+2025-08-09 12:12:04,936 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 0
+2025-08-09 12:12:04,937 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-08-09 12:12:04,993 - __main__ - INFO - Document parser initialized
+2025-08-09 12:12:05,000 - werkzeug - WARNING -  * Debugger is active!
+2025-08-09 12:12:05,007 - werkzeug - INFO -  * Debugger PIN: 289-453-737
+2025-08-09 12:18:17,386 - werkzeug - INFO -  * Detected change in '/Users/jashu/Desktop/Embsys project/config.py', reloading
+2025-08-09 12:18:17,927 - werkzeug - INFO -  * Restarting with stat
+2025-08-09 12:18:19,004 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-08-09 12:18:19,004 - __main__ - INFO - Vector store initialized successfully
+2025-08-09 12:18:19,010 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 0
+2025-08-09 12:18:19,010 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-08-09 12:18:19,089 - __main__ - INFO - Document parser initialized
+2025-08-09 12:18:19,096 - werkzeug - WARNING -  * Debugger is active!
+2025-08-09 12:18:19,103 - werkzeug - INFO -  * Debugger PIN: 289-453-737
+2025-08-09 12:22:00,958 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:22:00] "GET /chat HTTP/1.1" 200 -
+2025-08-09 12:22:00,975 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:22:00] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-08-09 12:22:00,976 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:22:00] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-08-09 12:22:00,980 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:22:00] "GET /api/health HTTP/1.1" 200 -
+2025-08-09 12:22:01,053 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:22:01] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 12:22:01,056 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:22:01] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 12:22:08,723 - __main__ - INFO - Making webhook call to: http://10.128.63.219:5678/webhook-test/chicago with method: GET
+2025-08-09 12:22:38,740 - __main__ - WARNING - Webhook call failed: http://10.128.63.219:5678/webhook-test/chicago - Error: Webhook request timed out after 30 seconds
+2025-08-09 12:22:38,742 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 12:22:38] "[31m[1mPOST /api/webhook HTTP/1.1[0m" 408 -
+2025-08-09 14:10:23,674 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:23] "GET /chat HTTP/1.1" 200 -
+2025-08-09 14:10:23,700 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:23] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-08-09 14:10:23,701 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:23] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-08-09 14:10:23,712 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:23] "GET /api/health HTTP/1.1" 200 -
+2025-08-09 14:10:23,829 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:23] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 14:10:23,832 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:23] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 14:10:23,976 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:23] "GET /chat HTTP/1.1" 200 -
+2025-08-09 14:10:23,992 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:23] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-08-09 14:10:23,992 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:23] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-08-09 14:10:23,996 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:23] "GET /api/health HTTP/1.1" 200 -
+2025-08-09 14:10:24,009 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:24] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 14:10:24,011 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:24] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 14:10:24,109 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:24] "GET /chat HTTP/1.1" 200 -
+2025-08-09 14:10:24,119 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:24] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-08-09 14:10:24,119 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:24] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-08-09 14:10:24,122 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:24] "GET /api/health HTTP/1.1" 200 -
+2025-08-09 14:10:24,135 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:24] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 14:10:24,137 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:24] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 14:10:29,011 - __main__ - INFO - Making webhook call to: http://10.128.63.219:5678/webhook-test/chicago with method: GET
+2025-08-09 14:10:29,019 - __main__ - WARNING - Webhook call failed: http://10.128.63.219:5678/webhook-test/chicago - Error: Failed to connect to webhook endpoint
+2025-08-09 14:10:29,020 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:29] "[35m[1mPOST /api/webhook HTTP/1.1[0m" 502 -
+2025-08-09 14:10:31,301 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:31] "GET /chat HTTP/1.1" 200 -
+2025-08-09 14:10:31,311 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:31] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-08-09 14:10:31,314 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:31] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-08-09 14:10:31,320 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:31] "GET /api/health HTTP/1.1" 200 -
+2025-08-09 14:10:31,341 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:31] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 14:10:31,354 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:10:31] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 14:11:01,617 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:11:01] "GET /chat HTTP/1.1" 200 -
+2025-08-09 14:11:01,634 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:11:01] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-08-09 14:11:01,635 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:11:01] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-08-09 14:11:01,639 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:11:01] "GET /api/health HTTP/1.1" 200 -
+2025-08-09 14:11:01,653 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:11:01] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 14:11:01,655 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:11:01] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 14:11:52,244 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:11:52] "GET /chat HTTP/1.1" 200 -
+2025-08-09 14:11:52,265 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:11:52] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-08-09 14:11:52,266 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:11:52] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-08-09 14:11:52,270 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:11:52] "GET /api/health HTTP/1.1" 200 -
+2025-08-09 14:11:52,283 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:11:52] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 14:11:52,286 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 14:11:52] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 20:10:50,180 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-08-09 20:10:50,181 - __main__ - INFO - Vector store initialized successfully
+2025-08-09 20:10:50,187 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 0
+2025-08-09 20:10:50,187 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-08-09 20:10:50,264 - __main__ - INFO - Document parser initialized
+2025-08-09 20:10:50,283 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:4000
+ * Running on http://192.168.67.129:4000
+2025-08-09 20:10:50,283 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-09 20:10:50,284 - werkzeug - INFO -  * Restarting with stat
+2025-08-09 20:10:51,165 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-08-09 20:10:51,165 - __main__ - INFO - Vector store initialized successfully
+2025-08-09 20:10:51,171 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 0
+2025-08-09 20:10:51,171 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-08-09 20:10:51,210 - __main__ - INFO - Document parser initialized
+2025-08-09 20:10:51,216 - werkzeug - WARNING -  * Debugger is active!
+2025-08-09 20:10:51,225 - werkzeug - INFO -  * Debugger PIN: 289-453-737
+2025-08-09 20:10:54,289 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 20:10:54] "GET /chat HTTP/1.1" 200 -
+2025-08-09 20:10:54,355 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 20:10:54] "GET /static/css/chatbot.css HTTP/1.1" 200 -
+2025-08-09 20:10:54,356 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 20:10:54] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-08-09 20:10:54,465 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 20:10:54] "GET /api/health HTTP/1.1" 200 -
+2025-08-09 20:10:54,554 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 20:10:54] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 20:10:54,557 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 20:10:54] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 20:11:38,656 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 20:11:38] "GET /chat HTTP/1.1" 200 -
+2025-08-09 20:11:38,685 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 20:11:38] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-08-09 20:11:38,686 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 20:11:38] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-08-09 20:11:38,700 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 20:11:38] "GET /api/health HTTP/1.1" 200 -
+2025-08-09 20:11:38,712 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 20:11:38] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 20:11:38,715 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 20:11:38] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-09 20:11:45,575 - __main__ - INFO - File saved: uploads/Store_Inventory_Analysis_Corrected.csv
+2025-08-09 20:11:46,860 - chatbot_modules.utils.simple_vector_store - INFO - Added 1 documents to vector store
+2025-08-09 20:11:46,861 - __main__ - INFO - Successfully processed Store_Inventory_Analysis_Corrected.csv: 1 chunks
+2025-08-09 20:11:46,862 - werkzeug - INFO - 127.0.0.1 - - [09/Aug/2025 20:11:46] "POST /api/upload HTTP/1.1" 200 -
+2025-08-10 16:11:07,595 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-08-10 16:11:07,595 - __main__ - INFO - Vector store initialized successfully
+2025-08-10 16:11:07,601 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 1
+2025-08-10 16:11:07,601 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-08-10 16:11:07,692 - __main__ - INFO - Document parser initialized
+2025-08-10 16:11:07,713 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:4000
+ * Running on http://192.168.67.129:4000
+2025-08-10 16:11:07,713 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-10 16:11:07,713 - werkzeug - INFO -  * Restarting with stat
+2025-08-10 16:11:08,484 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-08-10 16:11:08,484 - __main__ - INFO - Vector store initialized successfully
+2025-08-10 16:11:08,490 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 1
+2025-08-10 16:11:08,490 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-08-10 16:11:08,531 - __main__ - INFO - Document parser initialized
+2025-08-10 16:11:08,537 - werkzeug - WARNING -  * Debugger is active!
+2025-08-10 16:11:08,546 - werkzeug - INFO -  * Debugger PIN: 131-797-733
+2025-08-10 16:11:17,691 - __main__ - INFO - Making webhook call to: http://localhost:5678/webhook-test/chicago with method: GET
+2025-08-10 16:11:17,706 - __main__ - WARNING - Webhook call failed: http://localhost:5678/webhook-test/chicago - Error: HTTP 404: Not Found - The requested webhook "chicago" is not registered.
+2025-08-10 16:11:17,707 - werkzeug - INFO - 127.0.0.1 - - [10/Aug/2025 16:11:17] "[33mPOST /api/webhook HTTP/1.1[0m" 404 -
+2025-08-10 16:11:36,671 - werkzeug - INFO - 192.168.67.129 - - [10/Aug/2025 16:11:36] "GET / HTTP/1.1" 200 -
+2025-08-10 16:11:36,718 - werkzeug - INFO - 192.168.67.129 - - [10/Aug/2025 16:11:36] "GET /static/css/company.css HTTP/1.1" 200 -
+2025-08-10 16:11:36,720 - werkzeug - INFO - 192.168.67.129 - - [10/Aug/2025 16:11:36] "GET /static/js/company.js HTTP/1.1" 200 -
+2025-08-10 16:11:43,279 - werkzeug - INFO - 192.168.67.129 - - [10/Aug/2025 16:11:43] "GET /static/images/background.png HTTP/1.1" 200 -
+2025-08-10 16:11:44,809 - werkzeug - INFO - 192.168.67.129 - - [10/Aug/2025 16:11:44] "GET /favicon.ico HTTP/1.1" 200 -
+2025-08-10 16:15:24,589 - werkzeug - INFO -  * Detected change in '/Users/jashu/Desktop/Embsys project/setup_local_n8n_integration.py', reloading
+2025-08-10 16:15:25,126 - werkzeug - INFO -  * Restarting with stat
+2025-08-10 16:15:26,286 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-08-10 16:15:26,286 - __main__ - INFO - Vector store initialized successfully
+2025-08-10 16:15:26,292 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 1
+2025-08-10 16:15:26,292 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-08-10 16:15:26,359 - __main__ - INFO - Document parser initialized
+2025-08-10 16:15:26,366 - werkzeug - WARNING -  * Debugger is active!
+2025-08-10 16:15:26,373 - werkzeug - INFO -  * Debugger PIN: 131-797-733
+2025-08-10 20:43:42,784 - werkzeug - INFO - 127.0.0.1 - - [10/Aug/2025 20:43:42] "GET / HTTP/1.1" 200 -
+2025-08-10 20:43:42,800 - werkzeug - INFO - 127.0.0.1 - - [10/Aug/2025 20:43:42] "[36mGET /static/css/company.css HTTP/1.1[0m" 304 -
+2025-08-10 20:43:42,801 - werkzeug - INFO - 127.0.0.1 - - [10/Aug/2025 20:43:42] "[36mGET /static/js/company.js HTTP/1.1[0m" 304 -
+2025-08-10 20:43:42,804 - werkzeug - INFO - 127.0.0.1 - - [10/Aug/2025 20:43:42] "GET /static/images/background.png HTTP/1.1" 200 -
+2025-08-10 20:43:42,948 - werkzeug - INFO - 127.0.0.1 - - [10/Aug/2025 20:43:42] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-08-10 20:43:45,641 - werkzeug - INFO - 127.0.0.1 - - [10/Aug/2025 20:43:45] "[32mGET /start-free HTTP/1.1[0m" 302 -
+2025-08-10 20:43:45,656 - werkzeug - INFO - 127.0.0.1 - - [10/Aug/2025 20:43:45] "GET /chat HTTP/1.1" 200 -
+2025-08-10 20:43:45,670 - werkzeug - INFO - 127.0.0.1 - - [10/Aug/2025 20:43:45] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-08-10 20:43:45,672 - werkzeug - INFO - 127.0.0.1 - - [10/Aug/2025 20:43:45] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-08-10 20:43:45,690 - werkzeug - INFO - 127.0.0.1 - - [10/Aug/2025 20:43:45] "GET /api/health HTTP/1.1" 200 -
+2025-08-10 20:43:45,705 - werkzeug - INFO - 127.0.0.1 - - [10/Aug/2025 20:43:45] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-10 20:43:45,712 - werkzeug - INFO - 127.0.0.1 - - [10/Aug/2025 20:43:45] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-08-10 20:44:13,106 - __main__ - INFO - Making webhook call to: http://localhost:5678/webhook/chicago with method: GET
+2025-08-10 20:44:13,179 - __main__ - WARNING - Webhook call failed: http://localhost:5678/webhook/chicago - Error: HTTP 404: Not Found - The requested webhook "GET chicago" is not registered.
+2025-08-10 20:44:13,179 - werkzeug - INFO - 127.0.0.1 - - [10/Aug/2025 20:44:13] "[33mPOST /api/webhook HTTP/1.1[0m" 404 -
+2025-09-25 21:28:39,910 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-09-25 21:28:39,911 - __main__ - INFO - Vector store initialized successfully
+2025-09-25 21:28:39,918 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 1
+2025-09-25 21:28:39,918 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-09-25 21:28:40,106 - __main__ - INFO - Document parser initialized
+2025-09-25 21:28:40,132 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:4000
+ * Running on http://10.213.136.66:4000
+2025-09-25 21:28:40,132 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-25 21:28:40,132 - werkzeug - INFO -  * Restarting with stat
+2025-09-25 21:28:40,899 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-09-25 21:28:40,901 - __main__ - INFO - Vector store initialized successfully
+2025-09-25 21:28:40,907 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 1
+2025-09-25 21:28:40,907 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-09-25 21:28:40,943 - __main__ - INFO - Document parser initialized
+2025-09-25 21:28:40,949 - werkzeug - WARNING -  * Debugger is active!
+2025-09-25 21:28:40,959 - werkzeug - INFO -  * Debugger PIN: 625-932-686
+2025-09-25 21:29:19,284 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:29:19] "GET / HTTP/1.1" 200 -
+2025-09-25 21:29:19,328 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:29:19] "GET /static/js/company.js HTTP/1.1" 200 -
+2025-09-25 21:29:19,328 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:29:19] "GET /static/css/company.css HTTP/1.1" 200 -
+2025-09-25 21:29:19,740 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:29:19] "GET /static/images/background.png HTTP/1.1" 200 -
+2025-09-25 21:29:20,047 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:29:20] "GET /favicon.ico HTTP/1.1" 200 -
+2025-09-25 21:30:16,855 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:30:16] "[32mGET /start-free HTTP/1.1[0m" 302 -
+2025-09-25 21:30:16,868 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:30:16] "GET /chat HTTP/1.1" 200 -
+2025-09-25 21:30:16,900 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:30:16] "GET /static/css/chatbot.css HTTP/1.1" 200 -
+2025-09-25 21:30:16,902 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:30:16] "GET /static/js/chatbot.js HTTP/1.1" 200 -
+2025-09-25 21:30:16,934 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:30:16] "GET /api/health HTTP/1.1" 200 -
+2025-09-25 21:30:16,963 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:30:16] "GET /static/icon.png HTTP/1.1" 200 -
+2025-09-25 21:30:16,966 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:30:16] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:30:35,517 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:30:35] "GET /chat HTTP/1.1" 200 -
+2025-09-25 21:30:35,534 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:30:35] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-09-25 21:30:35,536 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:30:35] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-09-25 21:30:35,540 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:30:35] "GET /api/health HTTP/1.1" 200 -
+2025-09-25 21:30:35,556 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:30:35] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:30:35,558 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:30:35] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:33:25,205 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:33:25] "GET / HTTP/1.1" 200 -
+2025-09-25 21:33:25,444 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:33:25] "GET /static/js/company.js HTTP/1.1" 200 -
+2025-09-25 21:33:25,446 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:33:25] "GET /static/css/company.css HTTP/1.1" 200 -
+2025-09-25 21:33:25,741 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:33:25] "GET /static/images/background.png HTTP/1.1" 200 -
+2025-09-25 21:33:26,342 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:33:26] "GET /favicon.ico HTTP/1.1" 200 -
+2025-09-25 21:35:08,123 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:35:08] "[32mGET /start-free HTTP/1.1[0m" 302 -
+2025-09-25 21:35:08,318 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:35:08] "GET /chat HTTP/1.1" 200 -
+2025-09-25 21:35:08,582 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:35:08] "GET /static/css/chatbot.css HTTP/1.1" 200 -
+2025-09-25 21:35:08,626 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:35:08] "GET /static/js/chatbot.js HTTP/1.1" 200 -
+2025-09-25 21:35:08,839 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:35:08] "GET /static/icon.png HTTP/1.1" 200 -
+2025-09-25 21:35:08,840 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:35:08] "GET /api/health HTTP/1.1" 200 -
+2025-09-25 21:35:08,958 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:35:08] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:35:15,489 - __main__ - INFO - Making webhook call to: https://jjaasshh.app.n8n.cloud/webhook/477b4e39-131f-4161-8791-238bc07d0cf0 with method: GET
+2025-09-25 21:35:16,175 - __main__ - WARNING - Webhook call failed: https://jjaasshh.app.n8n.cloud/webhook/477b4e39-131f-4161-8791-238bc07d0cf0 - Error: HTTP 404: Not Found - The requested webhook "GET 477b4e39-131f-4161-8791-238bc07d0cf0" is not registered.
+2025-09-25 21:35:16,176 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:35:16] "[33mPOST /api/webhook HTTP/1.1[0m" 404 -
+2025-09-25 21:35:39,738 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:35:39] "GET /chat HTTP/1.1" 200 -
+2025-09-25 21:35:39,906 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:35:39] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-09-25 21:35:39,963 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:35:39] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-09-25 21:35:40,072 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:35:40] "GET /api/health HTTP/1.1" 200 -
+2025-09-25 21:35:40,091 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:35:40] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:35:40,216 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:35:40] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:35:54,188 - __main__ - INFO - Making webhook call to: https://jjaasshh.app.n8n.cloud/webhook/477b4e39-131f-4161-8791-238bc07d0cf0 with method: GET
+2025-09-25 21:35:54,793 - __main__ - WARNING - Webhook call failed: https://jjaasshh.app.n8n.cloud/webhook/477b4e39-131f-4161-8791-238bc07d0cf0 - Error: HTTP 404: Not Found - The requested webhook "GET 477b4e39-131f-4161-8791-238bc07d0cf0" is not registered.
+2025-09-25 21:35:54,794 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:35:54] "[33mPOST /api/webhook HTTP/1.1[0m" 404 -
+2025-09-25 21:37:43,571 - __main__ - INFO - Making webhook call to: https://jjaasshh.app.n8n.cloud/webhook/477b4e39-131f-4161-8791-238bc07d0cf0 with method: GET
+2025-09-25 21:37:44,354 - __main__ - WARNING - Webhook call failed: https://jjaasshh.app.n8n.cloud/webhook/477b4e39-131f-4161-8791-238bc07d0cf0 - Error: HTTP 404: Not Found - The requested webhook "GET 477b4e39-131f-4161-8791-238bc07d0cf0" is not registered.
+2025-09-25 21:37:44,356 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:37:44] "[33mPOST /api/webhook HTTP/1.1[0m" 404 -
+2025-09-25 21:37:59,967 - __main__ - INFO - Searching vector store for query: 'HELLO...'
+2025-09-25 21:37:59,973 - __main__ - INFO - Collection has 1 documents
+2025-09-25 21:38:01,026 - chromadb.segment.impl.vector.local_persistent_hnsw - WARNING - Number of requested results 5 is greater than number of elements in index 1, updating n_results = 1
+2025-09-25 21:38:01,031 - chatbot_modules.utils.simple_vector_store - INFO - Raw similarity scores before filtering: [0]
+2025-09-25 21:38:01,031 - chatbot_modules.utils.simple_vector_store - INFO - Similarity threshold: 0.0
+2025-09-25 21:38:01,031 - chatbot_modules.utils.simple_vector_store - INFO - Search returned 1 results for query: HELLO...
+2025-09-25 21:38:01,032 - __main__ - INFO - Found 1 relevant chunks with scores: [0]
+2025-09-25 21:38:01,032 - __main__ - INFO - All similarity scores: [0]
+2025-09-25 21:38:01,032 - __main__ - INFO - Max similarity score: 0
+2025-09-25 21:38:01,032 - __main__ - INFO - Min similarity score: 0
+2025-09-25 21:38:01,032 - __main__ - INFO - Generating response for query: 'HELLO...'
+2025-09-25 21:38:01,032 - __main__ - INFO - Context chunks available: 1
+2025-09-25 21:38:01,032 - __main__ - INFO - LLM model available: True
+2025-09-25 21:38:01,032 - __main__ - INFO - Sending request to LLM with context
+2025-09-25 21:38:04,832 - __main__ - INFO - LLM response generated successfully
+2025-09-25 21:38:04,834 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:04] "POST /api/query HTTP/1.1" 200 -
+2025-09-25 21:38:15,088 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:15] "GET / HTTP/1.1" 200 -
+2025-09-25 21:38:15,320 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:15] "[36mGET /static/js/company.js HTTP/1.1[0m" 304 -
+2025-09-25 21:38:15,374 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:15] "[36mGET /static/css/company.css HTTP/1.1[0m" 304 -
+2025-09-25 21:38:15,579 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:15] "[36mGET /static/images/background.png HTTP/1.1[0m" 304 -
+2025-09-25 21:38:15,730 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:15] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-09-25 21:38:30,704 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:30] "[32mGET /start-free HTTP/1.1[0m" 302 -
+2025-09-25 21:38:30,839 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:30] "GET /chat HTTP/1.1" 200 -
+2025-09-25 21:38:31,070 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:31] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-09-25 21:38:31,070 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:31] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-09-25 21:38:31,335 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:31] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:38:31,341 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:31] "GET /api/health HTTP/1.1" 200 -
+2025-09-25 21:38:31,454 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:31] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:38:40,469 - __main__ - INFO - Making webhook call to: https://jjaasshh.app.n8n.cloud/webhook/477b4e39-131f-4161-8791-238bc07d0cf0 with method: GET
+2025-09-25 21:38:41,181 - __main__ - WARNING - Webhook call failed: https://jjaasshh.app.n8n.cloud/webhook/477b4e39-131f-4161-8791-238bc07d0cf0 - Error: HTTP 404: Not Found - The requested webhook "GET 477b4e39-131f-4161-8791-238bc07d0cf0" is not registered.
+2025-09-25 21:38:41,182 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:41] "[33mPOST /api/webhook HTTP/1.1[0m" 404 -
+2025-09-25 21:38:53,380 - chatbot_modules.utils.simple_vector_store - INFO - Cleared collection: document_store
+2025-09-25 21:38:53,381 - __main__ - INFO - Document store and uploads cleared
+2025-09-25 21:38:53,382 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:53] "POST /api/clear HTTP/1.1" 200 -
+2025-09-25 21:38:57,506 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:57] "GET /chat HTTP/1.1" 200 -
+2025-09-25 21:38:57,693 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:57] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-09-25 21:38:57,694 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:57] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-09-25 21:38:57,830 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:57] "GET /api/health HTTP/1.1" 200 -
+2025-09-25 21:38:57,886 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:57] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:38:58,002 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:38:58] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:43:02,914 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:02] "GET /chat HTTP/1.1" 200 -
+2025-09-25 21:43:02,936 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:02] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-09-25 21:43:02,937 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:02] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-09-25 21:43:02,943 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:02] "GET /api/health HTTP/1.1" 200 -
+2025-09-25 21:43:03,022 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:03] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:43:03,024 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:03] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:43:03,671 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:03] "GET /chat HTTP/1.1" 200 -
+2025-09-25 21:43:03,686 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:03] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-09-25 21:43:03,687 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:03] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-09-25 21:43:03,692 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:03] "GET /api/health HTTP/1.1" 200 -
+2025-09-25 21:43:03,708 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:03] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:43:03,710 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:03] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:43:03,847 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:03] "GET /chat HTTP/1.1" 200 -
+2025-09-25 21:43:03,857 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:03] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-09-25 21:43:03,858 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:03] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-09-25 21:43:03,861 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:03] "GET /api/health HTTP/1.1" 200 -
+2025-09-25 21:43:03,877 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:03] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:43:03,879 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:03] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:43:04,013 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "GET /chat HTTP/1.1" 200 -
+2025-09-25 21:43:04,022 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-09-25 21:43:04,022 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-09-25 21:43:04,025 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "GET /api/health HTTP/1.1" 200 -
+2025-09-25 21:43:04,039 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:43:04,041 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:43:04,147 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "GET /chat HTTP/1.1" 200 -
+2025-09-25 21:43:04,157 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-09-25 21:43:04,157 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-09-25 21:43:04,160 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "GET /api/health HTTP/1.1" 200 -
+2025-09-25 21:43:04,175 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:43:04,178 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:43:04,314 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "GET /chat HTTP/1.1" 200 -
+2025-09-25 21:43:04,324 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-09-25 21:43:04,324 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-09-25 21:43:04,327 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "GET /api/health HTTP/1.1" 200 -
+2025-09-25 21:43:04,343 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:43:04,346 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:43:04,484 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "GET /chat HTTP/1.1" 200 -
+2025-09-25 21:43:04,495 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-09-25 21:43:04,495 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-09-25 21:43:04,499 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "GET /api/health HTTP/1.1" 200 -
+2025-09-25 21:43:04,511 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:43:04,514 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:43:04] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:46:32,865 - __main__ - INFO - Making webhook call to: https://jjaasshh.app.n8n.cloud/webhook/477b4e39-131f-4161-8791-238bc07d0cf0 with method: POST
+2025-09-25 21:46:34,682 - __main__ - WARNING - Webhook call failed: https://jjaasshh.app.n8n.cloud/webhook/477b4e39-131f-4161-8791-238bc07d0cf0 - Error: HTTP 404: Not Found - The requested webhook "POST 477b4e39-131f-4161-8791-238bc07d0cf0" is not registered.
+2025-09-25 21:46:34,684 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:46:34] "[33mPOST /api/webhook HTTP/1.1[0m" 404 -
+2025-09-25 21:47:04,798 - __main__ - INFO - Making webhook call to: https://jjaasshh.app.n8n.cloud/webhook-test/477b4e39-131f-4161-8791-238bc07d0cf0 with method: GET
+2025-09-25 21:47:05,708 - __main__ - INFO - Webhook call successful: https://jjaasshh.app.n8n.cloud/webhook-test/477b4e39-131f-4161-8791-238bc07d0cf0 - Status: 200
+2025-09-25 21:47:05,710 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:47:05] "POST /api/webhook HTTP/1.1" 200 -
+2025-09-25 21:47:48,362 - __main__ - INFO - Making webhook call to: https://jjaasshh.app.n8n.cloud/webhook-test/477b4e39-131f-4161-8791-238bc07d0cf0 with method: GET
+2025-09-25 21:47:49,123 - __main__ - INFO - Webhook call successful: https://jjaasshh.app.n8n.cloud/webhook-test/477b4e39-131f-4161-8791-238bc07d0cf0 - Status: 200
+2025-09-25 21:47:49,124 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:47:49] "POST /api/webhook HTTP/1.1" 200 -
+2025-09-25 21:47:56,647 - __main__ - INFO - Searching vector store for query: 'hello my name is jashwanth...'
+2025-09-25 21:47:56,652 - __main__ - INFO - Collection has 0 documents
+2025-09-25 21:47:56,653 - __main__ - WARNING - No documents in collection - upload some documents first
+2025-09-25 21:47:56,653 - __main__ - INFO - Generating response for query: 'hello my name is jashwanth...'
+2025-09-25 21:47:56,653 - __main__ - INFO - Context chunks available: 0
+2025-09-25 21:47:56,653 - __main__ - INFO - LLM model available: True
+2025-09-25 21:47:56,653 - __main__ - INFO - Sending request to LLM without context
+2025-09-25 21:47:59,364 - __main__ - INFO - LLM response generated successfully
+2025-09-25 21:47:59,366 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:47:59] "POST /api/query HTTP/1.1" 200 -
+2025-09-25 21:48:02,131 - __main__ - INFO - Making webhook call to: https://jjaasshh.app.n8n.cloud/webhook-test/477b4e39-131f-4161-8791-238bc07d0cf0 with method: GET
+2025-09-25 21:48:02,741 - __main__ - WARNING - Webhook call failed: https://jjaasshh.app.n8n.cloud/webhook-test/477b4e39-131f-4161-8791-238bc07d0cf0 - Error: HTTP 404: Not Found - The requested webhook "477b4e39-131f-4161-8791-238bc07d0cf0" is not registered.
+2025-09-25 21:48:02,742 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:48:02] "[33mPOST /api/webhook HTTP/1.1[0m" 404 -
+2025-09-25 21:48:07,933 - __main__ - INFO - Making webhook call to: https://jjaasshh.app.n8n.cloud/webhook-test/477b4e39-131f-4161-8791-238bc07d0cf0 with method: GET
+2025-09-25 21:48:08,486 - __main__ - INFO - Webhook call successful: https://jjaasshh.app.n8n.cloud/webhook-test/477b4e39-131f-4161-8791-238bc07d0cf0 - Status: 200
+2025-09-25 21:48:08,487 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:48:08] "POST /api/webhook HTTP/1.1" 200 -
+2025-09-25 21:50:03,354 - __main__ - INFO - Making webhook call to: https://jjaasshh.app.n8n.cloud/webhook-test/477b4e39-131f-4161-8791-238bc07d0cf0 with method: GET
+2025-09-25 21:50:03,917 - __main__ - INFO - Webhook call successful: https://jjaasshh.app.n8n.cloud/webhook-test/477b4e39-131f-4161-8791-238bc07d0cf0 - Status: 200
+2025-09-25 21:50:03,919 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:50:03] "POST /api/webhook HTTP/1.1" 200 -
+2025-09-25 21:53:52,086 - __main__ - INFO - Making webhook call to: https://jjaasshh.app.n8n.cloud/webhook-test/477b4e39-131f-4161-8791-238bc07d0cf0 with method: GET
+2025-09-25 21:53:52,753 - __main__ - WARNING - Webhook call failed: https://jjaasshh.app.n8n.cloud/webhook-test/477b4e39-131f-4161-8791-238bc07d0cf0 - Error: HTTP 404: Not Found - The requested webhook "477b4e39-131f-4161-8791-238bc07d0cf0" is not registered.
+2025-09-25 21:53:52,754 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:53:52] "[33mPOST /api/webhook HTTP/1.1[0m" 404 -
+2025-09-25 21:54:02,951 - __main__ - INFO - Making webhook call to: https://jjaasshh.app.n8n.cloud/webhook-test/643b9245-0966-4e97-b411-2e6626f87785 with method: GET
+2025-09-25 21:54:03,503 - __main__ - WARNING - Webhook call failed: https://jjaasshh.app.n8n.cloud/webhook-test/643b9245-0966-4e97-b411-2e6626f87785 - Error: HTTP 500: Internal Server Error - Workflow Webhook Error: Workflow could not be started!
+2025-09-25 21:54:03,504 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:54:03] "[35m[1mPOST /api/webhook HTTP/1.1[0m" 500 -
+2025-09-25 21:55:32,192 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:55:32] "GET /chat HTTP/1.1" 200 -
+2025-09-25 21:55:32,344 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:55:32] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-09-25 21:55:32,344 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:55:32] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-09-25 21:55:32,353 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:55:32] "GET /api/health HTTP/1.1" 200 -
+2025-09-25 21:55:32,428 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:55:32] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:55:32,432 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:55:32] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-09-25 21:56:01,385 - __main__ - INFO - Making webhook call to: https://jjaasshh.app.n8n.cloud/webhook-test/643b9245-0966-4e97-b411-2e6626f87785 with method: POST
+2025-09-25 21:56:02,016 - __main__ - WARNING - Webhook call failed: https://jjaasshh.app.n8n.cloud/webhook-test/643b9245-0966-4e97-b411-2e6626f87785 - Error: HTTP 404: Not Found - This webhook is not registered for POST requests. Did you mean to make a GET request?
+2025-09-25 21:56:02,017 - werkzeug - INFO - 127.0.0.1 - - [25/Sep/2025 21:56:02] "[33mPOST /api/webhook HTTP/1.1[0m" 404 -
+2025-10-09 21:20:21,397 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-10-09 21:20:21,398 - __main__ - INFO - Vector store initialized successfully
+2025-10-09 21:20:21,405 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 0
+2025-10-09 21:20:21,405 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-10-09 21:20:21,589 - __main__ - INFO - Document parser initialized
+2025-10-09 21:20:21,624 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:4000
+ * Running on http://10.217.255.25:4000
+2025-10-09 21:20:21,624 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-09 21:20:21,625 - werkzeug - INFO -  * Restarting with stat
+2025-10-09 21:20:22,617 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2025-10-09 21:20:22,617 - __main__ - INFO - Vector store initialized successfully
+2025-10-09 21:20:22,647 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 0
+2025-10-09 21:20:22,647 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2025-10-09 21:20:22,697 - __main__ - INFO - Document parser initialized
+2025-10-09 21:20:22,709 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 21:20:22,736 - werkzeug - INFO -  * Debugger PIN: 625-932-686
+2025-10-09 21:20:30,628 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:20:30] "GET / HTTP/1.1" 200 -
+2025-10-09 21:20:30,679 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:20:30] "GET /static/css/company.css HTTP/1.1" 200 -
+2025-10-09 21:20:30,679 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:20:30] "GET /static/js/company.js HTTP/1.1" 200 -
+2025-10-09 21:20:31,006 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:20:31] "GET /static/images/background.png HTTP/1.1" 200 -
+2025-10-09 21:20:31,421 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:20:31] "GET /favicon.ico HTTP/1.1" 200 -
+2025-10-09 21:20:37,193 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:20:37] "[32mGET /start-free HTTP/1.1[0m" 302 -
+2025-10-09 21:20:37,206 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:20:37] "GET /chat HTTP/1.1" 200 -
+2025-10-09 21:20:37,227 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:20:37] "GET /static/css/chatbot.css HTTP/1.1" 200 -
+2025-10-09 21:20:37,228 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:20:37] "GET /static/js/chatbot.js HTTP/1.1" 200 -
+2025-10-09 21:20:37,266 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:20:37] "GET /api/health HTTP/1.1" 200 -
+2025-10-09 21:20:37,287 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:20:37] "GET /static/icon.png HTTP/1.1" 200 -
+2025-10-09 21:20:37,290 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:20:37] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-10-09 21:20:40,156 - __main__ - INFO - Searching vector store for query: 'hy...'
+2025-10-09 21:20:40,159 - __main__ - INFO - Collection has 0 documents
+2025-10-09 21:20:40,159 - __main__ - WARNING - No documents in collection - upload some documents first
+2025-10-09 21:20:40,159 - __main__ - INFO - Generating response for query: 'hy...'
+2025-10-09 21:20:40,159 - __main__ - INFO - Context chunks available: 0
+2025-10-09 21:20:40,159 - __main__ - INFO - LLM model available: True
+2025-10-09 21:20:40,159 - __main__ - INFO - Sending request to LLM without context
+2025-10-09 21:20:42,823 - __main__ - INFO - LLM response generated successfully
+2025-10-09 21:20:42,824 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:20:42] "POST /api/query HTTP/1.1" 200 -
+2025-10-09 21:26:57,716 - __main__ - INFO - Searching vector store for query: 'hi...'
+2025-10-09 21:26:57,722 - __main__ - INFO - Collection has 0 documents
+2025-10-09 21:26:57,722 - __main__ - WARNING - No documents in collection - upload some documents first
+2025-10-09 21:26:57,722 - __main__ - INFO - Generating response for query: 'hi...'
+2025-10-09 21:26:57,722 - __main__ - INFO - Context chunks available: 0
+2025-10-09 21:26:57,722 - __main__ - INFO - LLM model available: True
+2025-10-09 21:26:57,723 - __main__ - INFO - Sending request to LLM without context
+2025-10-09 21:27:00,975 - __main__ - INFO - LLM response generated successfully
+2025-10-09 21:27:00,977 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:27:00] "POST /api/query HTTP/1.1" 200 -
+2025-10-09 21:27:14,857 - chatbot_modules.utils.simple_vector_store - INFO - Cleared collection: document_store
+2025-10-09 21:27:14,857 - __main__ - INFO - Document store and uploads cleared
+2025-10-09 21:27:14,858 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:27:14] "POST /api/clear HTTP/1.1" 200 -
+2025-10-09 21:27:18,439 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:27:18] "GET / HTTP/1.1" 200 -
+2025-10-09 21:27:18,456 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:27:18] "[36mGET /static/css/company.css HTTP/1.1[0m" 304 -
+2025-10-09 21:27:18,456 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:27:18] "[36mGET /static/js/company.js HTTP/1.1[0m" 304 -
+2025-10-09 21:27:18,465 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:27:18] "[36mGET /static/images/background.png HTTP/1.1[0m" 304 -
+2025-10-09 21:27:18,712 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:27:18] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-10-09 21:27:20,909 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:27:20] "[32mGET /start-free HTTP/1.1[0m" 302 -
+2025-10-09 21:27:20,914 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:27:20] "GET /chat HTTP/1.1" 200 -
+2025-10-09 21:27:20,935 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:27:20] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-10-09 21:27:20,936 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:27:20] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-10-09 21:27:20,952 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:27:20] "GET /api/health HTTP/1.1" 200 -
+2025-10-09 21:27:20,964 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:27:20] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-10-09 21:27:20,966 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:27:20] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-10-09 21:27:36,426 - __main__ - INFO - Making webhook call to: https://Jashu171-n8n.hf.space/webhook-test/48bd4b83-7061-4dd8-8599-52f24ebabdc2 with method: POST
+2025-10-09 21:27:40,301 - __main__ - INFO - Webhook call successful: https://Jashu171-n8n.hf.space/webhook-test/48bd4b83-7061-4dd8-8599-52f24ebabdc2 - Status: 200
+2025-10-09 21:27:40,302 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:27:40] "POST /api/webhook HTTP/1.1" 200 -
+2025-10-09 21:43:16,143 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:43:16] "GET / HTTP/1.1" 200 -
+2025-10-09 21:43:16,170 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:43:16] "[36mGET /static/css/company.css HTTP/1.1[0m" 304 -
+2025-10-09 21:43:16,172 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:43:16] "[36mGET /static/js/company.js HTTP/1.1[0m" 304 -
+2025-10-09 21:43:16,183 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:43:16] "[36mGET /static/images/background.png HTTP/1.1[0m" 304 -
+2025-10-09 21:43:16,315 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:43:16] "[36mGET /favicon.ico HTTP/1.1[0m" 304 -
+2025-10-09 21:43:40,380 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:43:40] "[32mGET /start-free HTTP/1.1[0m" 302 -
+2025-10-09 21:43:40,389 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:43:40] "GET /chat HTTP/1.1" 200 -
+2025-10-09 21:43:40,405 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:43:40] "[36mGET /static/css/chatbot.css HTTP/1.1[0m" 304 -
+2025-10-09 21:43:40,406 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:43:40] "[36mGET /static/js/chatbot.js HTTP/1.1[0m" 304 -
+2025-10-09 21:43:40,424 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:43:40] "GET /api/health HTTP/1.1" 200 -
+2025-10-09 21:43:40,447 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:43:40] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2025-10-09 21:43:40,449 - werkzeug - INFO - 10.217.255.25 - - [09/Oct/2025 21:43:40] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2026-02-14 14:18:14,595 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2026-02-14 14:18:14,596 - __main__ - INFO - Vector store initialized successfully
+2026-02-14 14:18:14,608 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 0
+2026-02-14 14:18:14,608 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2026-02-14 14:18:14,929 - __main__ - INFO - Document parser initialized
+2026-02-14 14:18:14,958 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:4000
+ * Running on http://10.163.146.165:4000
+2026-02-14 14:18:14,958 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-14 14:18:14,959 - werkzeug - INFO -  * Restarting with stat
+2026-02-14 14:18:16,550 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2026-02-14 14:18:16,550 - __main__ - INFO - Vector store initialized successfully
+2026-02-14 14:18:16,561 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 0
+2026-02-14 14:18:16,561 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2026-02-14 14:18:16,663 - __main__ - INFO - Document parser initialized
+2026-02-14 14:18:16,692 - werkzeug - WARNING -  * Debugger is active!
+2026-02-14 14:18:16,713 - werkzeug - INFO -  * Debugger PIN: 781-272-459
+2026-02-14 14:18:34,627 - chatbot_modules.utils.simple_vector_store - INFO - Loaded existing collection: document_store
+2026-02-14 14:18:34,628 - __main__ - INFO - Vector store initialized successfully
+2026-02-14 14:18:34,638 - __main__ - INFO - Vector store ready - Collection: document_store, Documents: 0
+2026-02-14 14:18:34,638 - __main__ - INFO - LLM model initialized: gemini-2.0-flash-exp
+2026-02-14 14:18:34,748 - __main__ - INFO - Document parser initialized
+2026-02-14 14:18:41,484 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:18:41] "GET / HTTP/1.1" 200 -
+2026-02-14 14:18:41,500 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:18:41] "GET /static/css/company.css HTTP/1.1" 200 -
+2026-02-14 14:18:41,501 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:18:41] "GET /static/js/company.js HTTP/1.1" 200 -
+2026-02-14 14:18:41,802 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:18:41] "GET /static/images/background.png HTTP/1.1" 200 -
+2026-02-14 14:18:42,048 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:18:42] "GET /favicon.ico HTTP/1.1" 200 -
+2026-02-14 14:18:51,373 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:18:51] "[32mGET /start-free HTTP/1.1[0m" 302 -
+2026-02-14 14:18:51,384 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:18:51] "GET /chat HTTP/1.1" 200 -
+2026-02-14 14:18:51,399 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:18:51] "GET /static/css/chatbot.css HTTP/1.1" 200 -
+2026-02-14 14:18:51,400 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:18:51] "GET /static/js/chatbot.js HTTP/1.1" 200 -
+2026-02-14 14:18:51,433 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:18:51] "GET /api/health HTTP/1.1" 200 -
+2026-02-14 14:18:51,454 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:18:51] "GET /static/icon.png HTTP/1.1" 200 -
+2026-02-14 14:18:51,457 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:18:51] "[36mGET /static/icon.png HTTP/1.1[0m" 304 -
+2026-02-14 14:18:57,214 - __main__ - INFO - Searching vector store for query: 'hlo...'
+2026-02-14 14:18:57,216 - __main__ - INFO - Collection has 0 documents
+2026-02-14 14:18:57,217 - __main__ - WARNING - No documents in collection - upload some documents first
+2026-02-14 14:18:57,217 - __main__ - INFO - Generating response for query: 'hlo...'
+2026-02-14 14:18:57,217 - __main__ - INFO - Context chunks available: 0
+2026-02-14 14:18:57,217 - __main__ - INFO - LLM model available: True
+2026-02-14 14:18:57,217 - __main__ - INFO - Sending request to LLM without context
+2026-02-14 14:18:57,874 - __main__ - ERROR - Error generating response: 429 Quota exceeded for quota metric 'Generate Content API requests per minute' and limit 'GenerateContent request limit per minute for a region' of service 'generativelanguage.googleapis.com' for consumer 'project_number:300131713942'. [reason: "RATE_LIMIT_EXCEEDED"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+metadata {
+  key: "quota_unit"
+  value: "1/min/{project}/{region}"
+}
+metadata {
+  key: "quota_metric"
+  value: "generativelanguage.googleapis.com/generate_content_requests"
+}
+metadata {
+  key: "quota_location"
+  value: "asia-southeast1"
+}
+metadata {
+  key: "quota_limit"
+  value: "GenerateContentRequestsPerMinutePerProjectPerRegion"
+}
+metadata {
+  key: "quota_limit_value"
+  value: "0"
+}
+metadata {
+  key: "consumer"
+  value: "projects/300131713942"
+}
+, links {
+  description: "Request a higher quota limit."
+  url: "https://cloud.google.com/docs/quotas/help/request_increase"
+}
+]
+Traceback (most recent call last):
+  File "/Users/jashu/Documents/Projects/Embsys project copy/app.py", line 807, in generate_response
+    response = llm_model.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jashu/.pyenv/versions/3.12.3/lib/python3.12/site-packages/google/generativeai/generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jashu/.pyenv/versions/3.12.3/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 835, in generate_content
+    response = rpc(
+               ^^^^
+  File "/Users/jashu/.pyenv/versions/3.12.3/lib/python3.12/site-packages/google/api_core/gapic_v1/method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jashu/.pyenv/versions/3.12.3/lib/python3.12/site-packages/google/api_core/retry/retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+           ^^^^^^^^^^^^^
+  File "/Users/jashu/.pyenv/versions/3.12.3/lib/python3.12/site-packages/google/api_core/retry/retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jashu/.pyenv/versions/3.12.3/lib/python3.12/site-packages/google/api_core/retry/retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "/Users/jashu/.pyenv/versions/3.12.3/lib/python3.12/site-packages/google/api_core/retry/retry_unary.py", line 147, in retry_target
+    result = target()
+             ^^^^^^^^
+  File "/Users/jashu/.pyenv/versions/3.12.3/lib/python3.12/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jashu/.pyenv/versions/3.12.3/lib/python3.12/site-packages/google/api_core/grpc_helpers.py", line 78, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.ResourceExhausted: 429 Quota exceeded for quota metric 'Generate Content API requests per minute' and limit 'GenerateContent request limit per minute for a region' of service 'generativelanguage.googleapis.com' for consumer 'project_number:300131713942'. [reason: "RATE_LIMIT_EXCEEDED"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+metadata {
+  key: "quota_unit"
+  value: "1/min/{project}/{region}"
+}
+metadata {
+  key: "quota_metric"
+  value: "generativelanguage.googleapis.com/generate_content_requests"
+}
+metadata {
+  key: "quota_location"
+  value: "asia-southeast1"
+}
+metadata {
+  key: "quota_limit"
+  value: "GenerateContentRequestsPerMinutePerProjectPerRegion"
+}
+metadata {
+  key: "quota_limit_value"
+  value: "0"
+}
+metadata {
+  key: "consumer"
+  value: "projects/300131713942"
+}
+, links {
+  description: "Request a higher quota limit."
+  url: "https://cloud.google.com/docs/quotas/help/request_increase"
+}
+]
+2026-02-14 14:18:57,884 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:18:57] "POST /api/query HTTP/1.1" 200 -
+2026-02-14 14:18:59,669 - __main__ - INFO - Making webhook call to: https://jjaasshh.app.n8n.cloud/webhook/477b4e39-131f-4161-8791-238bc07d0cf0 with method: GET
+2026-02-14 14:19:01,196 - __main__ - WARNING - Webhook call failed: https://jjaasshh.app.n8n.cloud/webhook/477b4e39-131f-4161-8791-238bc07d0cf0 - Error: HTTP 404: Not Found
+2026-02-14 14:19:01,197 - werkzeug - INFO - 127.0.0.1 - - [14/Feb/2026 14:19:01] "[33mPOST /api/webhook HTTP/1.1[0m" 404 -

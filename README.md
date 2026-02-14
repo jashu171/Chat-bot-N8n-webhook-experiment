@@ -1,300 +1,429 @@
-# Enhanced RAG Pipeline System
+# CHAT-Bot with N8n webhook - AI Chatbot with RAG Pipeline
 
-A comprehensive Retrieval-Augmented Generation (RAG) system with multi-format document processing, email alerts, and intelligent question-answering capabilities.
+A unified Flask application that combines a company website with an integrated AI chatbot powered by Google Gemini, ChromaDB vector store, and document processing capabilities. The system supports document uploads, semantic search, intelligent responses using Retrieval-Augmented Generation (RAG), and N8n webhook integration for external automation.
 
 ## Features
 
-### 🚀 Core Capabilities
-- **Multi-format Document Processing**: PDF, DOCX, PPTX, CSV, XLSX, TXT, MD
-- **Intelligent Chunking**: Sentence-boundary aware text segmentation
-- **Vector Storage**: ChromaDB with persistent storage
-- **RAG + General Knowledge**: Hybrid response generation using Google Gemini 2.0 Flash
-- **Email Alerts**: Automatic notifications for Excel files with contact information
-- **Web Interface**: Clean, responsive chat interface
+- **AI Chatbot Interface**: Interactive chat with Google Gemini LLM
+- **Document Management**: Upload and process PDF, DOCX, PPTX, CSV, TXT, and MD files
+- **Vector Store**: ChromaDB-based semantic search with sentence transformers
+- **RAG Pipeline**: Retrieves relevant documents and generates context-aware responses
+- **Company Website**: Multi-page website with About, Services, Pricing, and Contact sections
+- **Webhook Integration**: N8N workflow integration for external automation
+- **File Upload**: Secure file handling with size validation
+- **Health Monitoring**: System status and health check endpoints
 
-### 📧 Email Alert System
-- **Contact Detection**: Automatically extracts emails, phone numbers, and locations from Excel files
-- **Smart Notifications**: Sends alerts to detected email addresses
-- **SMTP Support**: Configurable email server settings
-- **Template System**: Professional HTML email templates
+## Project Structure
 
-### 🔍 Advanced Search & Retrieval
-- **Semantic Search**: Similarity-based document retrieval
-- **Metadata Filtering**: Search within specific files or document types
-- **Confidence Scoring**: Quality assessment of retrieved context
-- **Source Attribution**: Clear references to original documents
+```
+.
+├── app.py                          # Main Flask application
+├── config.py                       # N8n webhook configuration
+├── requirements.txt                # Python dependencies
+├── .env                           # Environment variables (create from .env.example)
+├── README.md                      # This file
+│
+├── chatbot_modules/               # Core chatbot functionality
+│   ├── agents/                    # AI agents and coordinators
+│   │   ├── mcp_coordinator.py     # MCP coordination logic
+│   │   ├── mcp_ingestion_agent.py # Document ingestion
+│   │   ├── mcp_llm_agent.py       # LLM agent
+│   │   └── mcp_retrieval_agent.py # Retrieval logic
+│   │
+│   └── utils/                     # Utility modules
+│       ├── document_parser.py     # Document parsing
+│       ├── simple_vector_store.py # ChromaDB wrapper
+│       ├── vector_store.py        # Vector store interface
+│       ├── mcp_client.py          # MCP client
+│       ├── mcp.py                 # MCP utilities
+│       └── webhook_client.py      # N8n webhook integration
+│
+├── static/                        # Frontend assets
+│   ├── css/                       # Stylesheets
+│   ├── js/                        # JavaScript files
+│   └── images/                    # Images and icons
+│
+├── templates/                     # HTML templates
+│   ├── index.html                 # Home page
+│   ├── company/                   # Company website pages
+│   │   ├── index.html
+│   │   ├── about.html
+│   │   ├── services.html
+│   │   ├── pricing.html
+│   │   └── contact.html
+│   └── chatbot/                   # Chatbot interface
+│       └── index.html
+│
+├── uploads/                       # User uploaded documents
+├── chroma_db/                     # ChromaDB vector store persistence
+└── testing/                       # Test files
+    ├── test_app.py
+    ├── test_rag_pipeline.py
+    ├── test_webhook_integration.py
+    └── ...
+```
 
-## Quick Start
+## Prerequisites
 
-### 1. Installation
+- Python 3.8+
+- pip (Python package manager)
+- Google Gemini API key
+- Optional: N8N instance for webhook integration
+
+## Installation
+
+### 1. Clone the Repository
 
 ```bash
-# Clone the repository
-git clone <repository-url>
-cd enhanced-rag-pipeline
+git clone https://github.com/yourusername/chat-bot-n8n-webhook.git
+cd chat-bot-n8n-webhook
+```
 
-# Create virtual environment
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
+### 2. Create Virtual Environment
 
-# Install dependencies
+```bash
+# macOS/Linux
+python3 -m venv .venv
+source .venv/bin/activate
+
+# Windows
+python -m venv .venv
+.venv\Scripts\activate
+```
+
+### 3. Install Dependencies
+
+```bash
 pip install -r requirements.txt
 ```
 
-### 2. Configuration
+### 4. Configure Environment Variables
 
-```bash
-# Copy environment template
-cp .env.example .env
+Create a `.env` file in the project root (copy from `.env.example` if available):
 
-# Edit .env with your settings
-# Required: GEMINI_API_KEY
-# Optional: SMTP settings for email alerts
+```env
+# Required
+GEMINI_API_KEY=your_google_gemini_api_key_here
+
+# Optional - Agent Configuration
+CHUNK_SIZE=1000
+CHUNK_OVERLAP=200
+DEFAULT_SEARCH_K=5
+EMBEDDING_MODEL=all-MiniLM-L6-v2
+LLM_MODEL=gemini-2.0-flash
+
+# Optional - System Configuration
+MAX_FILE_SIZE_MB=32
+UPLOAD_FOLDER=uploads
+LOG_LEVEL=INFO
+API_HOST=0.0.0.0
+API_PORT=4000
+DEBUG=true
 ```
 
-### 3. Run the Application
+**Important**: Get your Google Gemini API key from [Google AI Studio](https://makersuite.google.com/app/apikey)
+
+## Running the Application
+
+### Start the Server
 
 ```bash
+# Activate virtual environment first
+source .venv/bin/activate  # macOS/Linux
+# or
+.venv\Scripts\activate     # Windows
+
+# Run the application
 python app.py
 ```
 
-Visit `http://localhost:8000` to access the web interface.
+The application will start on `http://localhost:4000`
 
-## Configuration
+### Access Points
 
-### Required Environment Variables
-
-```bash
-GEMINI_API_KEY=your_gemini_api_key_here
-```
-
-### Optional Configuration
-
-#### Document Processing
-```bash
-CHUNK_SIZE=1000                    # Characters per chunk
-CHUNK_OVERLAP=200                  # Overlap between chunks
-```
-
-#### Vector Storage
-```bash
-COLLECTION_NAME=rag_documents      # ChromaDB collection name
-EMBEDDING_MODEL=all-MiniLM-L6-v2   # Sentence transformer model
-PERSIST_DIRECTORY=./chroma_db      # Storage directory
-```
-
-#### Email Alerts
-```bash
-EMAIL_ALERTS_ENABLED=true
-SMTP_SERVER=smtp.gmail.com
-SMTP_PORT=587
-SMTP_USERNAME=your_email@gmail.com
-SMTP_PASSWORD=your_app_password
-SMTP_USE_TLS=true
-SMTP_SENDER_EMAIL=your_email@gmail.com
-SMTP_SENDER_NAME=RAG Pipeline System
-```
+- **Company Website**: http://localhost:4000/
+- **AI Chatbot**: http://localhost:4000/chat
+- **Health Check**: http://localhost:4000/health
+- **About**: http://localhost:4000/about
+- **Services**: http://localhost:4000/services
+- **Pricing**: http://localhost:4000/pricing
+- **Contact**: http://localhost:4000/contact
 
 ## API Endpoints
 
-### Document Management
+### Chat Endpoints
 
-#### Upload Documents
-```http
-POST /upload
-Content-Type: multipart/form-data
+- **POST** `/query` - Send a query to the chatbot
+  ```json
+  {
+    "query": "Your question here"
+  }
+  ```
 
-files: [file1, file2, ...]
-enable_email_alerts: true/false (optional)
+- **POST** `/upload_files` - Upload documents
+  - Accepts: PDF, DOCX, PPTX, CSV, TXT, MD files
+  - Max size: 32MB (configurable)
+
+- **GET** `/get_stats` - Get system statistics
+  - Returns: Document count, vector store status, etc.
+
+- **POST** `/clear_documents` - Clear all uploaded documents
+
+## Webhook Endpoints
+
+- **POST** `/call_webhook` - Trigger N8n webhook
+  ```json
+  {
+    "data": "payload"
+  }
+  ```
+
+### System Endpoints
+
+- **GET** `/health` - Health check endpoint
+- **GET** `/favicon.ico` - Favicon
+
+## Configuration
+
+### app.py Config Class
+
+Key configuration options in `app.py`:
+
+```python
+config.upload_folder = "uploads"           # Upload directory
+config.max_file_size_mb = 32               # Max file size
+config.allowed_extensions = {...}          # Allowed file types
+config.collection_name = "document_store"  # ChromaDB collection
+config.persist_directory = "./chroma_db"   # Vector store location
+config.embedding_model = "all-MiniLM-L6-v2" # Embedding model
+config.model_name = "gemini-2.0-flash-exp" # LLM model
+config.max_tokens = 2048                   # Max response tokens
+config.temperature = 0.7                   # LLM temperature
+config.chunk_size = 1000                   # Document chunk size
+config.chunk_overlap = 200                 # Chunk overlap
 ```
 
-#### Query Documents
-```http
-POST /query
-Content-Type: application/json
+### N8n Webhook Configuration
 
-{
-  "query": "Your question here",
-  "search_k": 5,
-  "file_filter": "optional_filename"
-}
+Edit `config.py` to configure N8n webhook:
+
+```python
+N8N_HOST = "localhost"  # or your N8N server IP
+N8N_PORT = 5678
+N8N_WEBHOOK_PATH = "webhook-test/chicago"
 ```
 
-#### System Health
-```http
-GET /health
-```
+## Document Processing
 
-#### Document Statistics
-```http
-GET /documents/stats
-```
+### Supported File Types
 
-#### Clear Documents
-```http
-DELETE /documents
-```
+- **PDF** (.pdf) - Via PyPDF2
+- **Word** (.docx) - Via python-docx
+- **PowerPoint** (.pptx) - Via python-pptx
+- **CSV** (.csv) - Via pandas
+- **Text** (.txt, .md) - Plain text
 
-### Email Configuration
+### Processing Pipeline
 
-#### Configure Email Settings
-```http
-POST /email/configure
-Content-Type: application/json
+1. File upload validation (type, size)
+2. Document parsing (extract text)
+3. Text chunking (1000 chars with 200 char overlap)
+4. Embedding generation (sentence-transformers)
+5. Vector storage (ChromaDB)
 
-{
-  "smtp_server": "smtp.gmail.com",
-  "smtp_port": 587,
-  "username": "your_email@gmail.com",
-  "password": "your_password",
-  "use_tls": true,
-  "sender_email": "your_email@gmail.com",
-  "sender_name": "RAG Pipeline System"
-}
-```
+## RAG Pipeline
 
-#### Test Email Configuration
-```http
-POST /email/test
-```
+The Retrieval-Augmented Generation pipeline:
 
-## Architecture
-
-### System Components
-
-1. **Document Parser**: Multi-format document processing with contact detection
-2. **Vector Store**: ChromaDB-based semantic search and storage
-3. **LLM Generator**: Google Gemini 2.0 Flash integration for response generation
-4. **Email Service**: SMTP-based notification system
-5. **RAG Pipeline**: Main orchestration controller
-6. **Web API**: Flask-based REST API with CORS support
-
-### Data Flow
-
-1. **Document Upload** → Parse → Extract Contacts → Store in Vector DB → Send Email Alerts
-2. **Query Processing** → Semantic Search → Context Retrieval → LLM Generation → Response
-
-## Supported File Formats
-
-| Format | Extension | Features |
-|--------|-----------|----------|
-| PDF | .pdf | Page-aware chunking |
-| Word | .docx | Section-aware processing |
-| PowerPoint | .pptx | Slide-based organization |
-| Excel | .xlsx | Contact detection, sheet processing |
-| CSV | .csv | Column analysis, statistics |
-| Text | .txt, .md | Encoding detection |
-
-## Email Alert Features
-
-### Contact Detection
-- **Email Addresses**: RFC-compliant validation
-- **Phone Numbers**: US and international formats
-- **Locations**: Address pattern recognition
-
-### Alert Types
-- **Contact Discovery**: Notifications when contact info is found
-- **Processing Complete**: Confirmation emails for successful uploads
-
-### Template System
-- **HTML Templates**: Professional email formatting
-- **Dynamic Content**: File-specific information
-- **Responsive Design**: Mobile-friendly emails
-
-## Development
-
-### Project Structure
-```
-enhanced-rag-pipeline/
-├── app.py                 # Main Flask application
-├── models/
-│   └── data_models.py     # Data structures and configuration
-├── services/
-│   ├── document_parser.py # Document processing
-│   ├── vector_store.py    # ChromaDB integration
-│   ├── llm_response_generator.py # Gemini integration
-│   └── email_alert_service.py # Email notifications
-├── controllers/
-│   └── rag_pipeline.py    # Main orchestration
-├── static/                # Frontend assets
-├── templates/             # HTML templates
-└── requirements.txt       # Dependencies
-```
-
-### Adding New Document Formats
-
-1. Extend `DocumentParser` class
-2. Add format-specific extraction method
-3. Update `get_supported_extensions()`
-4. Add format to file upload validation
-
-### Customizing Email Templates
-
-1. Modify `create_alert_template()` in `EmailAlertService`
-2. Update HTML structure and styling
-3. Add new template variables as needed
+1. **Query Embedding**: User query is converted to embeddings
+2. **Semantic Search**: Find similar documents in vector store
+3. **Context Retrieval**: Extract top-k relevant chunks
+4. **Prompt Construction**: Build context-aware prompt
+5. **LLM Generation**: Generate response with Google Gemini
+6. **Response Return**: Send response to user
 
 ## Troubleshooting
 
-### Common Issues
+### Issue: "GEMINI_API_KEY not found"
 
-#### "LLM model not available"
-- Verify `GEMINI_API_KEY` is set correctly
-- Check internet connectivity
-- Ensure API key has proper permissions
+**Solution**: Ensure `.env` file exists with valid API key:
+```bash
+echo "GEMINI_API_KEY=your_key_here" > .env
+```
 
-#### "SMTP connection failed"
-- Verify SMTP server settings
-- Check firewall/network restrictions
-- For Gmail: use App Passwords, not regular password
+### Issue: ChromaDB connection errors
 
-#### "ChromaDB initialization failed"
-- Ensure write permissions for `PERSIST_DIRECTORY`
-- Check disk space availability
-- Verify sentence-transformers model download
+**Solution**: Clear the vector store and restart:
+```bash
+rm -rf chroma_db/
+python app.py
+```
 
-### Logging
+### Issue: Document upload fails
 
-The system provides comprehensive logging:
-- Application logs: `app.log`
-- Component-specific logging levels
-- Error tracking with stack traces
+**Solution**: Check file size and type:
+- Max size: 32MB (configurable in config)
+- Allowed types: PDF, DOCX, PPTX, CSV, TXT, MD
 
-### Performance Optimization
+### Issue: Port 4000 already in use
 
-- **Batch Processing**: Documents processed in configurable batches
-- **Connection Pooling**: Efficient database connections
-- **Caching**: Response caching for improved performance
-- **Async Processing**: Non-blocking operations where possible
+**Solution**: Change port in `.env`:
+```env
+API_PORT=5000
+```
+
+## Testing
+
+Run tests from the `testing/` directory:
+
+```bash
+# Test RAG pipeline
+python testing/test_rag_pipeline.py
+
+# Test webhook integration
+python testing/test_webhook_integration.py
+
+# Test app endpoints
+python testing/test_app.py
+```
+
+## Dependencies
+
+### Core Framework
+- **Flask** 3.0.0 - Web framework
+- **Flask-CORS** 4.0.0 - CORS support
+- **Werkzeug** 3.0.1 - WSGI utilities
+
+### AI & ML
+- **google-generativeai** 0.8.3 - Google Gemini API
+- **sentence-transformers** 2.2.2 - Embeddings
+- **chromadb** 0.4.22 - Vector database
+
+### Document Processing
+- **PyPDF2** 3.0.1 - PDF parsing
+- **python-docx** 1.1.0 - DOCX parsing
+
+### Utilities
+- **python-dotenv** 1.0.0 - Environment variables
+- **requests** 2.31.0 - HTTP client
+
+See `requirements.txt` for complete list with versions.
+
+## Performance Optimization
+
+### For Production
+
+1. **Disable Debug Mode**: Set `DEBUG=false` in `.env`
+2. **Use Production Server**: Replace Flask dev server with Gunicorn:
+   ```bash
+   pip install gunicorn
+   gunicorn -w 4 -b 0.0.0.0:4000 app:app
+   ```
+3. **Optimize Chunk Size**: Adjust `CHUNK_SIZE` based on your documents
+4. **Batch Processing**: Process multiple documents efficiently
+5. **Vector Store Indexing**: Ensure ChromaDB is properly indexed
+
+### Memory Management
+
+- Clear old documents regularly: `POST /clear_documents`
+- Monitor vector store size: `GET /get_stats`
+- Implement document retention policies
 
 ## Security Considerations
 
-- **API Key Management**: Environment-based configuration
-- **Input Validation**: Comprehensive request sanitization
-- **File Upload Security**: Type and size restrictions
-- **Email Security**: SMTP credential encryption
-- **CORS Configuration**: Configurable cross-origin policies
+1. **API Key Protection**: Never commit `.env` file to git
+2. **File Upload Validation**: Only allowed file types accepted
+3. **File Size Limits**: Enforced 32MB limit
+4. **CORS Configuration**: Adjust as needed for your domain
+5. **Input Sanitization**: Filenames are secured with `secure_filename()`
+
+## Deployment
+
+### Docker Deployment
+
+Create a `Dockerfile`:
+
+```dockerfile
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY . .
+
+ENV FLASK_APP=app.py
+ENV PYTHONUNBUFFERED=1
+
+EXPOSE 4000
+
+CMD ["python", "app.py"]
+```
+
+Build and run:
+
+```bash
+docker build -t embsys-intelligence .
+docker run -p 4000:4000 --env-file .env embsys-intelligence
+```
+
+### Heroku Deployment
+
+1. Create `Procfile`:
+   ```
+   web: gunicorn app:app
+   ```
+
+2. Deploy:
+   ```bash
+   heroku create your-app-name
+   heroku config:set GEMINI_API_KEY=your_key
+   git push heroku main
+   ```
 
 ## Contributing
 
 1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests for new functionality
-5. Submit a pull request
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit changes (`git commit -m 'Add amazing feature'`)
+4. Push to branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is licensed under the MIT License - see LICENSE file for details.
 
 ## Support
 
-For issues and questions:
-1. Check the troubleshooting section
-2. Review the API documentation
-3. Create an issue on GitHub
-4. Contact the development team
+For issues, questions, or suggestions:
+- Open an issue on GitHub
+- Check existing documentation
+- Review test files for usage examples
+
+## Roadmap
+
+- [ ] Multi-language support
+- [ ] Advanced analytics dashboard
+- [ ] Custom LLM model support
+- [ ] Real-time collaboration features
+- [ ] Advanced document processing (OCR, tables)
+- [ ] User authentication and roles
+- [ ] API rate limiting
+- [ ] Caching layer for frequent queries
+- [ ] N8n workflow templates
+- [ ] Advanced webhook retry logic
+
+## Acknowledgments
+
+- Google Gemini API for LLM capabilities
+- ChromaDB for vector storage
+- Sentence Transformers for embeddings
+- Flask community for the excellent framework
+- N8n for workflow automation
 
 ---
 
-**Enhanced RAG Pipeline** - Intelligent document processing with email alerts and advanced AI capabilities.
+**Last Updated**: February 2026
+**Version**: 1.0.0
+**Project**: CHAT-Bot with N8n webhook

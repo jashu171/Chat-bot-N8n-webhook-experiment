@@ -43,6 +43,15 @@ except ImportError as e:
     print(f"⚠️  Document Parser not available: {e}")
     DOCUMENT_PARSER_AVAILABLE = False
 
+try:
+    from chatbot_modules.utils.webhook_client import WebhookClient
+
+    WEBHOOK_CLIENT_AVAILABLE = True
+    print("✅ Webhook Client loaded")
+except ImportError as e:
+    print(f"⚠️  Webhook Client not available: {e}")
+    WEBHOOK_CLIENT_AVAILABLE = False
+
 # Try to import Google Generative AI
 try:
     import google.generativeai as genai
@@ -549,6 +558,7 @@ def get_stats():
                 "vector_store_available": vector_store is not None,
                 "llm_available": llm_model is not None,
                 "document_parser_available": document_parser is not None,
+                "webhook_client_available": WEBHOOK_CLIENT_AVAILABLE,
             },
         }
 
@@ -561,6 +571,150 @@ def get_stats():
     except Exception as e:
         logger.error(f"Error getting stats: {str(e)}")
         return jsonify({"error": "Failed to get statistics"}), 500
+
+
+@app.route("/api/webhook", methods=["POST"])
+def call_webhook():
+    """
+    Call N8N webhook and return response
+
+    Request body:
+    {
+        "webhook_url": "http://localhost:5678/webhook-test/chicago",
+        "method": "GET|POST",
+        "data": {...},  # optional
+        "headers": {...}  # optional
+    }
+
+    Response:
+    {
+        "status": "success|error",
+        "data": {...},
+        "message": "...",
+        "timestamp": "...",
+        "processing_time": 0.5
+    }
+    """
+    try:
+        # Check if webhook client is available
+        if not WEBHOOK_CLIENT_AVAILABLE:
+            return jsonify(
+                {
+                    "status": "error",
+                    "error": "Webhook client not available",
+                    "message": "Webhook functionality is not properly configured",
+                }
+            ), 503
+
+        # Get request data
+        data = request.get_json()
+        if not data:
+            return jsonify(
+                {
+                    "status": "error",
+                    "error": "No JSON data provided",
+                    "message": "Request body must contain JSON data",
+                }
+            ), 400
+
+        # Validate required webhook_url parameter
+        webhook_url = data.get("webhook_url", "").strip()
+        if not webhook_url:
+            return jsonify(
+                {
+                    "status": "error",
+                    "error": "Missing webhook_url parameter",
+                    "message": "webhook_url is required in request body",
+                }
+            ), 400
+
+        # Extract optional parameters
+        method = data.get("method", "GET").upper()
+        webhook_data = data.get("data")
+        webhook_headers = data.get("headers")
+
+        # Validate method
+        if method not in ["GET", "POST"]:
+            return jsonify(
+                {
+                    "status": "error",
+                    "error": f"Unsupported HTTP method: {method}",
+                    "message": "Only GET and POST methods are supported",
+                }
+            ), 400
+
+        logger.info(f"Making webhook call to: {webhook_url} with method: {method}")
+
+        # Create webhook client and make the call
+        with WebhookClient(timeout=30) as webhook_client:
+            webhook_result = webhook_client.call_webhook(
+                url=webhook_url,
+                method=method,
+                data=webhook_data,
+                headers=webhook_headers,
+            )
+
+        # Format response based on webhook result
+        if webhook_result["status"] == "success":
+            response = {
+                "status": "success",
+                "data": webhook_result["data"],
+                "message": "Webhook call completed successfully",
+                "timestamp": datetime.now().isoformat(),
+                "processing_time": webhook_result["processing_time"],
+                "webhook_url": webhook_result["webhook_url"],
+                "status_code": webhook_result["status_code"],
+            }
+
+            logger.info(
+                f"Webhook call successful: {webhook_url} - Status: {webhook_result['status_code']}"
+            )
+            return jsonify(response)
+
+        else:
+            # Handle webhook error
+            error_response = {
+                "status": "error",
+                "error": webhook_result["error"],
+                "error_code": webhook_result.get("error_code", "WEBHOOK_ERROR"),
+                "message": f"Webhook call failed: {webhook_result['error']}",
+                "timestamp": datetime.now().isoformat(),
+                "processing_time": webhook_result["processing_time"],
+                "webhook_url": webhook_result["webhook_url"],
+            }
+
+            # Include status code if available
+            if "status_code" in webhook_result:
+                error_response["status_code"] = webhook_result["status_code"]
+
+            logger.warning(
+                f"Webhook call failed: {webhook_url} - Error: {webhook_result['error']}"
+            )
+
+            # Return appropriate HTTP status code based on error type
+            if webhook_result.get("error_code") == "INVALID_URL":
+                return jsonify(error_response), 400
+            elif webhook_result.get("error_code") == "WEBHOOK_TIMEOUT":
+                return jsonify(error_response), 408
+            elif webhook_result.get("error_code") == "CONNECTION_ERROR":
+                return jsonify(error_response), 502
+            elif webhook_result.get("error_code") == "HTTP_ERROR":
+                # Use the original HTTP status code if available
+                status_code = webhook_result.get("status_code", 502)
+                return jsonify(error_response), status_code
+            else:
+                return jsonify(error_response), 500
+
+    except Exception as e:
+        logger.error(f"Webhook endpoint error: {str(e)}", exc_info=True)
+        return jsonify(
+            {
+                "status": "error",
+                "error": "Internal server error",
+                "message": f"Failed to process webhook request: {str(e)}",
+                "timestamp": datetime.now().isoformat(),
+            }
+        ), 500
 
 
 # ============================================================================

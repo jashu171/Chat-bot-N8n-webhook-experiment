@@ -1,17 +1,71 @@
-# Core Flask dependencies
+# Embsys Intelligence - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# ============================================================================
+# Core Web Framework
+# ============================================================================
 Flask==3.0.0
 Flask-CORS==4.0.0
-python-dotenv==1.0.0
+Werkzeug==3.0.1
 
-# AI and ML dependencies
+# ============================================================================
+# AI & Machine Learning
+# ============================================================================
+# Google Generative AI - LLM capabilities
 google-generativeai==0.8.3
+
+# Sentence Transformers - Embeddings for semantic search
 sentence-transformers==2.2.2
+
+# ChromaDB - Vector database for document storage and retrieval
 chromadb==0.4.22
 
-# Document processing
+# ============================================================================
+# Document Processing
+# ============================================================================
+# PDF parsing
 PyPDF2==3.0.1
+
+# Microsoft Word document parsing
 python-docx==1.1.0
 
-# Additional utilities
-Werkzeug==3.0.1
+# PowerPoint document parsing (optional, add if needed)
+# python-pptx==0.6.21
+
+# ============================================================================
+# Utilities & Configuration
+# ============================================================================
+# Environment variable management
+python-dotenv==1.0.0
+
+# HTTP client for webhook integration
 requests==2.31.0
+
+# ============================================================================
+# Optional Dependencies (uncomment as needed)
+# ============================================================================
+
+# For production deployment
+# gunicorn==21.2.0
+
+# For advanced data processing
+# pandas==2.0.0
+# numpy==1.24.0
+
+# For testing
+# pytest==7.4.0
+# pytest-cov==4.1.0
+
+# For API documentation
+# flask-swagger==0.2.14
+
+# For database ORM (if needed)
+# sqlalchemy==2.0.0
+
+# ============================================================================
+# Notes:
+# - Python 3.8+ required
+# - For Google Gemini API: Get key from https://makersuite.google.com/app/apikey
+# - For production: Use gunicorn instead of Flask dev server
+# - Update versions periodically for security patches
+# ============================================================================

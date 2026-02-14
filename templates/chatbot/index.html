@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Getsta - AI Chat Assistant</title>
+    <title>AI Chat Assistant</title>
     <link rel="icon" href="{{ url_for('static', filename='icon.png') }}" type="image/png">
     <link rel="shortcut icon" href="{{ url_for('static', filename='icon.png') }}" type="image/png">
     <link rel="apple-touch-icon" href="{{ url_for('static', filename='icon.png') }}">
@@ -20,33 +20,37 @@
         <div class="header">
             <div class="header-left">
                 <div class="logo">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M4 6H20V18H4V6Z" stroke="currentColor" stroke-width="2" />
-                        <path d="M12 6V18" stroke="currentColor" stroke-width="2" />
-                        <path d="M4 12H20" stroke="currentColor" stroke-width="2" />
+                    <path d="M4 6H20V18H4V6Z" stroke="currentColor" stroke-width="2" />
+                    <path d="M12 6V18" stroke="currentColor" stroke-width="2" />
+                    <path d="M4 12H20" stroke="currentColor" stroke-width="2" />
                     </svg>
-                    <span>Getsta AI</span>
+                    <span></span>
                 </div>
-                <a href="{{ url_for('index') }}" class="back-to-home">← Back to Home</a>
+                <a href="{{ url_for('index') }}" class="back-to-home"> ← Back to Home</a>
             </div>
             <div class="header-right">
                 <div class="memory-status" id="memoryStatus" title="Memory status">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                        <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
                     </svg>
                     <span>Memory Active</span>
                 </div>
                 <button class="header-clear-btn" onclick="clearMemory()" title="Clear memory">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M3 6h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                        <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                        <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                        <line x1="10" y1="11" x2="10" y2="17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                        <line x1="14" y1="11" x2="14" y2="17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M3 6h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" />
+                        <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" />
+                        <line x1="10" y1="11" x2="10" y2="17" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" />
+                        <line x1="14" y1="11" x2="14" y2="17" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" />
                     </svg>
                 </button>
-                <span class="user-count">History</span>
+                <span class="user-count">Clean</span>
             </div>
         </div>
 
@@ -55,7 +59,7 @@
             <div class="chat-container" id="chatContainer">
                 <div class="welcome-screen" id="welcomeScreen">
                     <div class="welcome-content">
-                        <h1>Hello! 👋 Welcome to Getsta</h1>
+                        <h1>Hello! 👋 Welcome</h1>
 
                         <h2>What can I help you with today?</h2>
 
@@ -73,6 +77,16 @@
 
                                 <input type="text" id="messageInput" placeholder="Ask anything" autocomplete="off">
 
+                                <button class="webhook-btn" onclick="toggleWebhookPanel()"
+                                    title="N8N Webhook: http://localhost:5678">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                    <span style="font-size: 10px; margin-left: 2px;">N8N</span>
+                                </button>
+
                                 <button class="send-btn" id="sendBtn" onclick="sendMessage()">
                                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
                                         xmlns="http://www.w3.org/2000/svg">
@@ -83,47 +97,126 @@
                                 </button>
                             </div>
                         </div>
+
+                        <!-- Webhook Panel -->
+                        <div class="webhook-panel compact" id="webhookPanel" style="display: none;"></div>
+                        <div class="webhook-panel-header">
+                            <h3>N8N Webhook Call</h3>
+                            <button class="close-webhook-btn" onclick="toggleWebhookPanel()">&times;</button>
+                        </div>
+                        <div class="webhook-panel-body">
+                            <div class="webhook-input-group">
+                                <label for="webhookUrl">Webhook URL:</label>
+                                <input type="text" id="webhookUrl"
+                                    placeholder="ENTER A VALID PRODCTION WEBHOOK URL"
+                                    value="https://jjaasshh.app.n8n.cloud/webhook/477b4e39-131f-4161-8791-238bc07d0cf0">
+                            </div>
+                            <div class="webhook-input-group">
+                                <label for="webhookMethod">Method:</label>
+                                <select id="webhookMethod">
+                                    <option value="GET">GET</option>
+                                    <option value="POST">POST</option>
+                                </select>
+                            </div>
+                            <div class="webhook-input-group" id="webhookDataGroup" style="display: none;">
+                                <label for="webhookData">Request Data (JSON):</label>
+                                <textarea id="webhookData" placeholder='{"key": "value"}' rows="2"></textarea>
+                            </div>
+                            <div class="webhook-actions">
+                                <button class="webhook-call-btn" onclick="callWebhook()">
+                                    <span class="webhook-btn-text">Call Webhook</span>
+                                    <div class="webhook-loading" style="display: none;">
+                                        <div class="spinner-small"></div>
+                                        <span>Calling...</span>
+                                    </div>
+                                </button>
+                            </div>
+                        </div>
                     </div>
                 </div>
+            </div>
 
-                <div class="messages" id="messages"></div>
+            <div class="messages" id="messages"></div>
 
-                <!-- Chat Input (shown when not in welcome mode) -->
-                <div class="chat-input-container" id="chatInputContainer" style="display: none;">
-                    <div class="input-wrapper">
-                        <button class="attach-btn" onclick="document.getElementById('fileInput').click()"
-                            title="Upload documents">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path
-                                    d="M21.44 11.05l-9.19 9.19a6.003 6.003 0 01-8.49-8.49l9.19-9.19a4.002 4.002 0 015.66 5.66l-9.2 9.19a2.001 2.001 0 01-2.83-2.83l8.49-8.48"
-                                    stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-                            </svg>
-                        </button>
+            <!-- Chat Input (shown when not in welcome mode) -->
+            <div class="chat-input-container" id="chatInputContainer" style="display: none;">
+                <div class="input-wrapper">
+                    <button class="attach-btn" onclick="document.getElementById('fileInput').click()"
+                        title="Upload documents">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M21.44 11.05l-9.19 9.19a6.003 6.003 0 01-8.49-8.49l9.19-9.19a4.002 4.002 0 015.66 5.66l-9.2 9.19a2.001 2.001 0 01-2.83-2.83l8.49-8.48"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </button>
 
-                        <input type="text" id="chatMessageInput" placeholder="Ask anything" autocomplete="off">
+                    <input type="text" id="chatMessageInput" placeholder="Ask anything" autocomplete="off">
 
-                        <button class="send-btn" id="chatSendBtn" onclick="sendChatMessage()">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <line x1="22" y1="2" x2="11" y2="13" stroke="currentColor" stroke-width="2" />
-                                <polygon points="22,2 15,22 11,13 2,9 22,2" stroke="currentColor" stroke-width="2" />
-                            </svg>
+                    <button class="webhook-btn" onclick="toggleWebhookPanel()"
+                        title="N8N Webhook: http://localhost:5678">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span style="font-size: 10px; margin-left: 2px;">N8N</span>
+                    </button>
+
+                    <button class="send-btn" id="chatSendBtn" onclick="sendChatMessage()">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <line x1="22" y1="2" x2="11" y2="13" stroke="currentColor" stroke-width="2" />
+                            <polygon points="22,2 15,22 11,13 2,9 22,2" stroke-2" />
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Webhook Panel for Chat Mode -->
+                <div class="webhook-panel compact" id="chatWebhookPanel" style="display: none;"></div>
+                <div class="webhook-panel-header">
+                    <h3>N8N Webhook Call</h3>
+                    <button class="close-webhook-btn" onclick="toggleWebhookPanel()">&times;</button>
+                </div>
+                <div class="webhook-panel-body">
+                    <div class="webhook-input-group">
+                        <label for="chatWebhookUrl">Webhook URL:</label>
+                        <input type="text" id="chatWebhookUrl"
+                            placeholder="ENTER A VAILD PRODUCTION WEBHOOK URL"
+                            value="https://jjaasshh.app.n8n.cloud/webhook/477b4e39-131f-4161-8791-238bc07d0cf0">
+                    </div>
+                    <div class="webhook-input-group">
+                        <label for="chatWebhookMethod">Method:</label>
+                        <select id="chatWebhookMethod">
+                            <option value="GET">GET</option>
+                            <option value="POST">POST</option>
+                        </select>
+                    </div>
+                    <div class="webhook-input-group" id="chatWebhookDataGroup" style="display: none;">
+                        <label for="chatWebhookData">Request Data (JSON):</label>
+                        <textarea id="chatWebhookData" placeholder='{"key": "value"}' rows="2"></textarea>
+                    </div>
+                    <div class="webhook-actions">
+                        <button class="webhook-call-btn" onclick="callWebhook()">
+                            <span class="webhook-btn-text">Call Webhook</span>
+                            <div class="webhook-loading" style="display: none;">
+                                <div class="spinner-small"></div>
+                                <span>Calling...</span>
+                            </div>
                         </button>
                     </div>
                 </div>
             </div>
         </div>
+    </div>
+    </div>
 
-        <!-- Footer -->
-        <div class="footer">
-            <button class="footer-btn" onclick="exploreUsecases()">
-                Explore Usecases
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <polyline points="6,9 12,15 18,9" stroke="currentColor" stroke-width="2" />
-                </svg>
-            </button>
-        </div>
+    <!-- Footer -->
+    <div class="footer">
+        <button class="footer-btn" onclick="exploreUsecases()">
+            Explore Usecases
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polyline points="6,9 12,15 18,9" stroke="currentColor" stroke-width="2" />
+            </svg>
+        </button>
+    </div>
     </div>
 
     <!-- Hidden file input -->

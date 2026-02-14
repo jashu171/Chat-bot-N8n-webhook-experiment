@@ -799,3 +799,479 @@ ile Query Interface Styles */
     border-radius: 6px;
     border: 1px solid #fecaca;
 }
+
+/* Webhook Button Styles */
+.webhook-btn {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 6px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #6366f1;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 500;
+    min-width: 36px;
+    height: 36px;
+}
+
+.webhook-btn:hover {
+    background-color: #6366f1;
+    color: white;
+    border-color: #6366f1;
+}
+
+.webhook-btn:active {
+    transform: scale(0.95);
+}
+
+/* Webhook Panel Styles - Compact Version */
+.webhook-panel {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    z-index: 1000;
+    margin-top: 4px;
+    animation: slideDown 0.15s ease-out;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.webhook-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    border-bottom: 1px solid #e5e7eb;
+    background-color: #f8fafc;
+}
+
+.webhook-panel-header h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #111827;
+    margin: 0;
+}
+
+.close-webhook-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: #6b7280;
+    cursor: pointer;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.close-webhook-btn:hover {
+    background-color: #f3f4f6;
+    color: #374151;
+}
+
+.webhook-panel-body {
+    padding: 12px;
+}
+
+.webhook-input-group {
+    margin-bottom: 10px;
+}
+
+.webhook-input-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 4px;
+    margin-bottom: 6px;
+}
+
+.webhook-input-group input,
+.webhook-input-group select,
+.webhook-input-group textarea {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #111827;
+    background-color: #ffffff;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.webhook-input-group input:focus,
+.webhook-input-group select:focus,
+.webhook-input-group textarea:focus {
+    outline: none;
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.webhook-input-group textarea {
+    resize: vertical;
+    font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+    font-size: 13px;
+}
+
+.webhook-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 12px;
+}
+
+.webhook-call-btn {
+    background-color: #6366f1;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 120px;
+    justify-content: center;
+}
+
+.webhook-call-btn:hover {
+    background-color: #5856eb;
+    transform: translateY(-1px);
+}
+
+.webhook-call-btn:active {
+    transform: translateY(0);
+}
+
+.webhook-call-btn:disabled {
+    background-color: #9ca3af;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.webhook-loading {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.spinner-small {
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top: 2px solid white;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Webhook Response Styles */
+.webhook-response {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 8px;
+}
+
+.webhook-response-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #475569;
+}
+
+.webhook-response-header svg {
+    color: #10b981;
+}
+
+.webhook-response-content {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 12px;
+    font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+    font-size: 13px;
+    color: #1e293b;
+    max-height: 400px;
+    overflow-y: auto;
+    line-height: 1.4;
+}
+
+.webhook-response-meta {
+    margin-top: 12px;
+    font-size: 12px;
+    color: #64748b;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.webhook-response-meta .meta-item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.webhook-response-meta strong {
+    color: #374151;
+}
+
+.webhook-url-section {
+    margin-top: 12px;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 12px;
+}
+
+.webhook-url-toggle {
+    background: none;
+    border: none;
+    color: #6366f1;
+    cursor: pointer;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 0;
+    transition: color 0.2s ease;
+}
+
+.webhook-url-toggle:hover {
+    color: #4f46e5;
+}
+
+.webhook-url-toggle svg {
+    transition: transform 0.2s ease;
+}
+
+.webhook-url-content {
+    margin-top: 8px;
+    padding: 8px;
+    background-color: #f1f5f9;
+    border-radius: 4px;
+    font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+    font-size: 11px;
+    word-break: break-all;
+}
+
+.webhook-error {
+    background-color: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #dc2626;
+}
+
+.webhook-error .webhook-response-header svg {
+    color: #dc2626;
+}
+
+/* JSON Formatting Styles */
+.json-object, .json-array {
+    color: #1e293b;
+}
+
+.json-object-content, .json-array-content {
+    margin-left: 16px;
+}
+
+.json-property, .json-array-item {
+    margin: 2px 0;
+}
+
+.json-key {
+    color: #0369a1;
+    font-weight: 500;
+}
+
+.json-string {
+    color: #059669;
+}
+
+.json-number {
+    color: #dc2626;
+}
+
+.json-boolean {
+    color: #7c3aed;
+    font-weight: 500;
+}
+
+.json-null {
+    color: #6b7280;
+    font-style: italic;
+}
+
+.json-undefined {
+    color: #6b7280;
+    font-style: italic;
+}
+
+.webhook-text {
+    color: #374151;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.webhook-primitive {
+    color: #1e293b;
+    font-weight: 500;
+}
+
+.webhook-null {
+    color: #6b7280;
+    font-style: italic;
+}
+
+/* Position webhook panels relative to their containers */
+.input-container {
+    position: relative;
+}
+
+.chat-input-container {
+    position: relative;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .webhook-panel {
+        left: -20px;
+        right: -20px;
+        margin-top: 8px;
+    }
+    
+    .webhook-panel-body {
+        padding: 16px;
+    }
+    
+    .webhook-actions {
+        justify-content: stretch;
+    }
+    
+    .webhook-call-btn {
+        width: 100%;
+    }
+}
+/* Co
+mpact Webhook Panel Mode */
+.webhook-panel.compact {
+    max-height: 200px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.webhook-panel.compact .webhook-panel-header {
+    padding: 6px 10px;
+}
+
+.webhook-panel.compact .webhook-panel-header h3 {
+    font-size: 13px;
+}
+
+.webhook-panel.compact .webhook-panel-body {
+    padding: 8px 10px;
+}
+
+.webhook-panel.compact .webhook-input-group {
+    margin-bottom: 8px;
+}
+
+.webhook-panel.compact .webhook-input-group label {
+    font-size: 11px;
+    margin-bottom: 2px;
+}
+
+.webhook-panel.compact .webhook-input-group input,
+.webhook-panel.compact .webhook-input-group select,
+.webhook-panel.compact .webhook-input-group textarea {
+    padding: 4px 6px;
+    font-size: 12px;
+    border-radius: 4px;
+}
+
+.webhook-panel.compact .webhook-actions {
+    margin-top: 8px;
+}
+
+.webhook-panel.compact .webhook-call-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+/* Always show webhook button with subtle highlight */
+.input-container .webhook-btn {
+    opacity: 0.8;
+    animation: pulse 2s infinite;
+}
+
+.input-container .webhook-btn:hover {
+    opacity: 1;
+    animation: none;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 0.8; }
+    50% { opacity: 1; }
+}
+
+/* Quick access webhook panel */
+.webhook-panel-quick {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 300px;
+    max-height: 250px;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1001;
+    display: none;
+}
+
+.webhook-panel-quick.show {
+    display: block;
+    animation: slideUp 0.2s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

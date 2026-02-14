@@ -1,3 +1,93 @@
-/.kiro/
-/.venv/
-/.vscode/
+# ============================================================================
+# Virtual Environments
+# ============================================================================
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.local
+.env.*.local
+
+# ============================================================================
+# IDE & Editor
+# ============================================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# ============================================================================
+# Python
+# ============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ============================================================================
+# Kiro
+# ============================================================================
+.kiro/
+
+# ============================================================================
+# Project Specific
+# ============================================================================
+# User uploaded files (keep directory but ignore contents)
+uploads/*
+!uploads/.gitkeep
+
+# Vector database (large, regenerated on startup)
+chroma_db/
+
+# Logs
+*.log
+working_app.log
+
+# Temporary files
+*.tmp
+*.temp
+test_compact_webhook.html
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ============================================================================
+# Optional - Uncomment if needed
+# ============================================================================
+# Database files
+# *.db
+# *.sqlite
+# *.sqlite3
+
+# Node modules (if using frontend build tools)
+# node_modules/
+# npm-debug.log
+# yarn-error.log
